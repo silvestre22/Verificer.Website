@@ -7,6 +7,22 @@
   <description>Private AI, custom AI agents, MCP servers and AI-assisted carbon reporting in Malaysia.</description>
   <language>en-my</language>
   <item>
+    <title>10 business problems an office AI machine solves, and which model to use</title>
+    <link>https://verificer.com/blog/llm-business-use-cases-office-ai-machine/</link>
+    <guid isPermaLink="true">https://verificer.com/blog/llm-business-use-cases-office-ai-machine/</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +0800</pubDate>
+    <category>AI agents</category>
+    <description>Practical scenarios for private AI on the Supermicro ARS-511GD-NB-LCC: the business problem, how an AI agent solves it, and which open-weight model fits, from invoice matching to contract review and meeting minutes.</description>
+  </item>
+  <item>
+    <title>Which LLMs can you run on the Supermicro ARS-511GD-NB-LCC? A 2026 model guide</title>
+    <link>https://verificer.com/blog/llm-models-for-supermicro-ars-511gd-nb-lcc/</link>
+    <guid isPermaLink="true">https://verificer.com/blog/llm-models-for-supermicro-ars-511gd-nb-lcc/</guid>
+    <pubDate>Sat, 19 Dec 2026 09:00:00 +0800</pubDate>
+    <category>On-premise AI</category>
+    <description>A practical guide to the open-weight language models that run on the Supermicro ARS-511GD-NB-LCC Super AI Station, from Qwen3.8 and Gemma 4 to gpt-oss, Nemotron 3 Super and DeepSeek V4-Flash, with memory fit and licences.</description>
+  </item>
+  <item>
     <title>Private AI for SMEs: putting an AI machine in your office</title>
     <link>https://verificer.com/blog/on-premise-ai-machine-for-sme-office/</link>
     <guid isPermaLink="true">https://verificer.com/blog/on-premise-ai-machine-for-sme-office/</guid>

@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en-MY" class="no-js">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Which LLMs can you run on the Supermicro ARS-511GD-NB-LCC? A 2026 model guide | Verificer</title>
+<meta name="description" content="A practical guide to the open-weight language models that run on the Supermicro ARS-511GD-NB-LCC Super AI Station, from Qwen3.8 and Gemma 4 to gpt-oss, Nemotron 3 Super and DeepSeek V4-Flash, with memory fit and licences." />
+<meta name="keywords" content="LLM for Supermicro Super AI Station, GB300 LLM models, run DeepSeek on premise, Qwen on premise Malaysia, gpt-oss-120b on premise, Nemotron 3 Super, open-weight LLM 2026" />
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+<link rel="canonical" href="https://verificer.com/blog/llm-models-for-supermicro-ars-511gd-nb-lcc/" />
+<link rel="alternate" type="application/rss+xml" title="Verificer Blog" href="https://verificer.com/blog/feed.xml" />
+<meta property="og:site_name" content="Verificer" />
+<meta property="og:locale" content="en_MY" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Which LLMs can you run on the Supermicro ARS-511GD-NB-LCC? A 2026 model guide | Verificer" />
+<meta property="og:description" content="A practical guide to the open-weight language models that run on the Supermicro ARS-511GD-NB-LCC Super AI Station, from Qwen3.8 and Gemma 4 to gpt-oss, Nemotron 3 Super and DeepSeek V4-Flash, with memory fit and licences." />
+<meta property="og:url" content="https://verificer.com/blog/llm-models-for-supermicro-ars-511gd-nb-lcc/" />
+<meta property="og:image" content="https://verificer.com/assets/images/photo-1782338938951-1cb2f9ec10a2.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Which LLMs can you run on the Supermicro ARS-511GD-NB-LCC? A 2026 model guide | Verificer" />
+<meta name="twitter:description" content="A practical guide to the open-weight language models that run on the Supermicro ARS-511GD-NB-LCC Super AI Station, from Qwen3.8 and Gemma 4 to gpt-oss, Nemotron 3 Super and DeepSeek V4-Flash, with memory fit and licences." />
+<meta name="twitter:image" content="https://verificer.com/assets/images/photo-1782338938951-1cb2f9ec10a2.jpg" />
+<meta property="article:published_time" content="2026-12-19T09:00:00+08:00" />
+<meta property="article:section" content="On-premise AI" />
+<meta name="theme-color" content="#121820" />
+<link rel="icon" type="image/png" href="../../assets/img/logo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" />
+<link rel="stylesheet" href="../../assets/css/styles.css" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BlogPosting",
+   "@id": "https://verificer.com/blog/llm-models-for-supermicro-ars-511gd-nb-lcc/#article",
+   "headline": "Which LLMs can you run on the Supermicro ARS-511GD-NB-LCC? A 2026 model guide",
+   "description": "A practical guide to the open-weight language models that run on the Supermicro ARS-511GD-NB-LCC Super AI Station, from Qwen3.8 and Gemma 4 to gpt-oss, Nemotron 3 Super and DeepSeek V4-Flash, with memory fit and licences.",
+   "abstract": "The Supermicro ARS-511GD-NB-LCC, with 252 GB of HBM3e GPU memory and 748 GB of coherent memory, can run mid-sized open-weight models such as Qwen3.8-27B and Gemma 4 31B, 120B-class models such as gpt-oss-120b and NVIDIA Nemotron 3 Super, and larger mixture-of-experts models such as DeepSeek V4-Flash, several at once. Verificer selects, installs and tests these models for each customer.",
+   "image": "https://verificer.com/assets/images/photo-1782338938951-1cb2f9ec10a2.jpg",
+   "datePublished": "2026-12-19T09:00:00+08:00",
+   "dateModified": "2026-12-19T09:00:00+08:00",
+   "author": {
+    "@type": "Organization",
+    "name": "Verificer engineering team",
+    "url": "https://verificer.com/#about"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://verificer.com/#organization",
+    "name": "Verificer",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://verificer.com/assets/img/logo-black.png"
+    }
+   },
+   "mainEntityOfPage": "https://verificer.com/blog/llm-models-for-supermicro-ars-511gd-nb-lcc/",
+   "inLanguage": "en-MY",
+   "articleSection": "On-premise AI",
+   "keywords": "LLM for Supermicro Super AI Station, GB300 LLM models, run DeepSeek on premise, Qwen on premise Malaysia, gpt-oss-120b on premise, Nemotron 3 Super, open-weight LLM 2026",
+   "wordCount": 828,
+   "isPartOf": {
+    "@id": "https://verificer.com/blog/#blog"
+   },
+   "about": {
+    "@id": "https://verificer.com/#organization"
+   },
+   "spatialCoverage": {
+    "@type": "Country",
+    "name": "Malaysia"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://verificer.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog",
+     "item": "https://verificer.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Which LLMs can you run on the Supermicro ARS-511GD-NB-LCC? A 2026 model guide",
+     "item": "https://verificer.com/blog/llm-models-for-supermicro-ars-511gd-nb-lcc/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What LLMs can run on the Supermicro ARS-511GD-NB-LCC?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Open-weight models such as Qwen3.8-27B, Gemma 4 31B, gpt-oss-120b, NVIDIA Nemotron 3 Super, Mistral Small 4 and DeepSeek V4-Flash fit within its 252 GB of HBM3e GPU memory, and larger models can load using its 748 GB coherent memory pool."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can the Supermicro Super AI Station run DeepSeek locally?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. DeepSeek V4-Flash, a 284B-parameter mixture-of-experts model released under the MIT licence in mixed FP4/FP8 precision, fits within the machine's GPU memory."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can several AI models run on one machine at the same time?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. With 252 GB of GPU memory and support for up to seven Multi-Instance GPU partitions, a general assistant, an agent model, an embedding model and speech recognition can run side by side."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which open-weight models allow commercial use?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Qwen3.8-27B, Gemma 4, gpt-oss-120b and Mistral Small 4 use Apache 2.0, and DeepSeek V4-Flash uses MIT. Some larger models have custom licences with conditions, so each licence should be checked before use."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="page-post">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+    <div class="container header-inner">
+        <a href="../../" class="brand" aria-label="Verificer home">
+            <img class="brand-logo brand-logo--light" src="../../assets/img/logo-white.png" alt="Verificer" width="1200" height="420" />
+            <img class="brand-logo brand-logo--dark" src="../../assets/img/logo-black.png" alt="" aria-hidden="true" width="1200" height="420" />
+        </a>
+
+        <nav class="main-nav" id="main-nav" aria-label="Main">
+            <ul>
+                <li><a href="../../#services">Services</a></li>
+                <li><a href="../../#on-premise">On-Premise AI</a></li>
+                <li><a href="../../#governance">Governance</a></li>
+                <li><a href="../../#industries">Industries</a></li>
+                <li><a href="../../#tracker">Tracker</a></li>
+                <li><a href="../../#carbon">Carbon</a></li>
+                <li><a href="../../blog/" class="active" aria-current="page">Blog</a></li>
+                <li><a href="../../#about">About</a></li>
+                <li class="nav-cta"><a href="../../#contact" class="btn btn-amber btn-sm">Book a discovery call</a></li>
+            </ul>
+        </nav>
+
+        <button class="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Open menu">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<main id="main">
+<article class="post" itemscope itemtype="https://schema.org/BlogPosting">
+<header class="post-hero">
+    <div class="container post-hero-inner">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a><span aria-hidden="true">/</span><a href="../">Blog</a><span aria-hidden="true">/</span><span>On-premise AI</span></nav>
+        <p class="eyebrow eyebrow--light">On-premise AI</p>
+        <h1 itemprop="headline">Which LLMs can you run on the Supermicro ARS-511GD-NB-LCC? A 2026 model guide</h1>
+        <p class="post-hero-meta">By the Verificer engineering team · <time itemprop="datePublished" datetime="2026-12-19">19 December 2026</time> · 4 min read</p>
+    </div>
+</header>
+
+<div class="container post-layout">
+    <figure class="media post-cover"><img src="../../assets/images/photo-1782338938951-1cb2f9ec10a2.jpg" alt="Glowing microchip on a circuit board" itemprop="image" /></figure>
+    <div class="prose" itemprop="articleBody">
+<p class="answer"><strong>Short answer:</strong> with 252 GB of fast HBM3e GPU memory and 748 GB of coherent memory in total, the Supermicro ARS-511GD-NB-LCC can run almost every open-weight model a business is likely to need. Mid-sized models such as <strong>Qwen3.8-27B</strong> and <strong>Gemma 4 31B</strong> run comfortably for many users. 120B-class models such as <strong>gpt-oss-120b</strong> and <strong>NVIDIA Nemotron 3 Super</strong> fit easily in GPU memory. Larger mixture-of-experts models such as <strong>DeepSeek V4-Flash</strong> fit too, and several models can run side by side on the one machine.</p>
+
+<figure class="product-figure"><img src="../../assets/images/supermicro-ars-511gd-nb-lcc.jpg" alt="Supermicro ARS-511GD-NB-LCC Super AI Station deskside tower" width="960" height="720" loading="lazy" /><figcaption>The Supermicro ARS-511GD-NB-LCC Super AI Station: 252 GB HBM3e GPU memory and 748 GB coherent memory in a deskside tower. Image: Supermicro.</figcaption></figure>
+<p>This guide is written for business owners and IT managers who are planning a <a href="../on-premise-ai-machine-for-sme-office/">private AI machine for the office</a>. Open-weight models improve every few months, so we re-test the list for every deployment. The models below are the ones we would consider at the end of 2026.</p>
+
+<h2>How to read memory fit</h2>
+<p>A model's weights need roughly <em>parameters × bytes per parameter</em> of memory: about 2 bytes at 16-bit, 1 byte at 8-bit and half a byte at 4-bit. On top of that, each active conversation needs working memory (the KV cache). The ARS-511GD-NB-LCC has two tiers:</p>
+<ul>
+<li><strong>252 GB HBM3e on the Blackwell Ultra GPU.</strong> The fastest memory. Models that fit here give the quickest answers to the most users.</li>
+<li><strong>496 GB LPDDR5X on the Grace CPU,</strong> linked to the GPU by NVLink-C2C so the two act as one 748 GB pool. This lets very large models load, at lower speed than pure GPU memory.</li>
+</ul>
+<p>The full calculation is in our <a href="../gpu-sizing-on-premise-llm/">GPU sizing guide</a>.</p>
+
+<h2>The models we would consider</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Model</th><th>Size</th><th>Licence</th><th>Approx. weights</th><th>Best at</th></tr></thead>
+<tbody>
+<tr><td>Qwen3.8-27B (Alibaba)</td><td>27B dense; reads images and video</td><td>Apache 2.0</td><td>~55 GB at 16-bit</td><td>All-round assistant, documents with images, multilingual, agents</td></tr>
+<tr><td>Gemma 4 31B (Google)</td><td>31B dense; reads images</td><td>Apache 2.0</td><td>~62 GB at 16-bit</td><td>Multilingual chat and writing, 256K context</td></tr>
+<tr><td>gpt-oss-120b (OpenAI)</td><td>117B total, 5.1B active (MoE)</td><td>Apache 2.0</td><td>~65 GB at 4-bit (MXFP4)</td><td>Reasoning and tool use at high speed</td></tr>
+<tr><td>Nemotron 3 Super (NVIDIA)</td><td>120B total, 12B active (hybrid Mamba-Transformer MoE)</td><td>NVIDIA open model licence</td><td>~70 GB in NVFP4</td><td>Multi-step agents, 1M-token context, optimised for Blackwell</td></tr>
+<tr><td>Mistral Small 4 (Mistral AI)</td><td>119B total, 6.5B active (MoE); reads images</td><td>Apache 2.0</td><td>~110 GB at 8-bit</td><td>Instruction following, reasoning, coding</td></tr>
+<tr><td>DeepSeek V4-Flash (DeepSeek)</td><td>284B total, 13B active (MoE)</td><td>MIT</td><td>Released in mixed FP4/FP8; fits in GPU memory</td><td>Deep reasoning, long documents (1M tokens), coding</td></tr>
+</tbody></table></div>
+<p class="note">Sizes and licences are from each developer's published model card at the time of writing. Weight sizes are approximate and exclude working memory for conversations. Always read the licence before commercial use.</p>
+
+<h2>Supporting models you will also want</h2>
+<ul>
+<li><strong>Embedding and re-ranking models</strong> that turn your documents into a searchable private index, so assistants answer from your files with sources.</li>
+<li><strong>Speech recognition</strong> such as OpenAI's open Whisper family, for transcribing meetings and calls on the machine.</li>
+<li><strong>Small models</strong> such as Gemma 4's compact sizes for fast, simple jobs like classifying emails or tagging documents.</li>
+</ul>
+<p>These are small and run alongside the main model with little effect on capacity.</p>
+
+<h2>Three example setups</h2>
+<h3>1. Office all-rounder (most SMEs)</h3>
+<p>Qwen3.8-27B for everyday chat, documents and images, plus an embedding model and Whisper. Uses well under half the GPU memory, leaving room for many concurrent users and a second model later.</p>
+<h3>2. Agents plus a reasoning specialist</h3>
+<p>Nemotron 3 Super or gpt-oss-120b to run <a href="../custom-ai-agent-development-malaysia/">AI agents</a> that call your ERP, CRM and accounting through <a href="../mcp-servers-explained/">MCP servers</a>, with Qwen3.8-27B for general chat. Both fit in GPU memory together. The GPU can be split into up to seven Multi-Instance GPU partitions so each workload gets guaranteed capacity.</p>
+<h3>3. Deep analysis</h3>
+<p>DeepSeek V4-Flash for long contracts, tenders and financial analysis that need careful reasoning over very long documents, with a smaller model for quick everyday questions.</p>
+
+<h2>What about trillion-parameter models?</h2>
+<p>Supermicro states the machine can run trillion-parameter models locally, using the 748 GB coherent memory pool at 4-bit precision. That is useful for experiments and occasional heavy jobs. For day-to-day company use we usually recommend the models above: they answer faster, serve more people at once and, in our testing on business tasks, the quality gap to the largest models is small.</p>
+
+<h2>Licences matter</h2>
+<p>Most models above use permissive licences (Apache 2.0 or MIT) that allow commercial use. Some newer, larger models carry custom licences with conditions such as attribution, usage restrictions or revenue thresholds. We check the licence of every model we install against how you plan to use it.</p>
+
+<h2>How Verificer chooses for you</h2>
+<p>We do not pick a model from a leaderboard. During discovery we collect real examples of your work, run two or three candidate models against them in your languages, and install the one that does your job best. When better models are released, we test and upgrade under your support plan. See <a href="../llm-business-use-cases-office-ai-machine/">which business problems each model solves</a> for practical scenarios.</p>
+
+        <section class="post-faq" aria-labelledby="faq-heading">
+            <h2 id="faq-heading">Frequently asked questions</h2>
+            <div class="faq-list">
+                <details class="faq-item">
+                    <summary>What LLMs can run on the Supermicro ARS-511GD-NB-LCC?</summary>
+                    <p>Open-weight models such as Qwen3.8-27B, Gemma 4 31B, gpt-oss-120b, NVIDIA Nemotron 3 Super, Mistral Small 4 and DeepSeek V4-Flash fit within its 252 GB of HBM3e GPU memory, and larger models can load using its 748 GB coherent memory pool.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Can the Supermicro Super AI Station run DeepSeek locally?</summary>
+                    <p>Yes. DeepSeek V4-Flash, a 284B-parameter mixture-of-experts model released under the MIT licence in mixed FP4/FP8 precision, fits within the machine&#x27;s GPU memory.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Can several AI models run on one machine at the same time?</summary>
+                    <p>Yes. With 252 GB of GPU memory and support for up to seven Multi-Instance GPU partitions, a general assistant, an agent model, an embedding model and speech recognition can run side by side.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Which open-weight models allow commercial use?</summary>
+                    <p>Qwen3.8-27B, Gemma 4, gpt-oss-120b and Mistral Small 4 use Apache 2.0, and DeepSeek V4-Flash uses MIT. Some larger models have custom licences with conditions, so each licence should be checked before use.</p>
+                </details>
+            </div>
+        </section>
+
+        <aside class="post-cta">
+            <p class="eyebrow">Talk to an engineer</p>
+            <h2>Planning private AI or carbon reporting in Malaysia?</h2>
+            <p>Book a one-hour discovery call with a Verificer engineer. You will leave with a view on feasibility, hardware and the first use case worth building.</p>
+            <div class="hero-actions">
+                <a class="btn btn-amber" href="mailto:sylvester@verificer.com?subject=Discovery%20call">Email us to book</a>
+                <a class="btn btn-outline-dark" href="https://wa.me/60122828652" target="_blank" rel="noopener">WhatsApp</a>
+            </div>
+        </aside>
+    </div>
+</div>
+</article>
+
+<section class="section related">
+    <div class="container">
+        <div class="section-head reveal"><p class="eyebrow">Keep reading</p><h2>Related articles</h2></div>
+        <div class="post-grid">
+            <article class="post-card reveal">
+                <a href="../llm-business-use-cases-office-ai-machine/" class="post-card-link">
+                    <figure class="media post-card-media"><img src="../../assets/images/photo-1583521214690-73421a1829a9.jpg" alt="Stacks of paper documents and file folders in an office" loading="lazy" /></figure>
+                    <div class="post-card-body">
+                        <p class="post-meta"><span class="post-cat">AI agents</span> · <time datetime="2026-12-21">21 December 2026</time></p>
+                        <h3>10 business problems an office AI machine solves, and which model to use</h3>
+                        <p>Practical scenarios for private AI on the Supermicro ARS-511GD-NB-LCC: the business problem, how an AI agent solves it, and which open-weight model fits, from invoice matching to contract review and meeting minutes.</p>
+                        <span class="link-arrow">Read article</span>
+                    </div>
+                </a>
+            </article>
+            <article class="post-card reveal">
+                <a href="../on-premise-ai-machine-for-sme-office/" class="post-card-link">
+                    <figure class="media post-card-media"><img src="../../assets/images/photo-1752650735608-6895f65de119.jpg" alt="Two colleagues working together at a desk in a small office" loading="lazy" /></figure>
+                    <div class="post-card-body">
+                        <p class="post-meta"><span class="post-cat">On-premise AI</span> · <time datetime="2026-12-18">18 December 2026</time></p>
+                        <h3>Private AI for SMEs: putting an AI machine in your office</h3>
+                        <p>Why Malaysian SMEs are running private AI on a single machine in their own office, what it can do, how Verificer deploys it, and why we recommend the Supermicro ARS-511GD-NB-LCC Super AI Station.</p>
+                        <span class="link-arrow">Read article</span>
+                    </div>
+                </a>
+            </article>
+            <article class="post-card reveal">
+                <a href="../gpu-sizing-on-premise-llm/" class="post-card-link">
+                    <figure class="media post-card-media"><img src="../../assets/images/photo-1778621962156-f9b3d255fb5f.jpg" alt="Graphics card with three fans" loading="lazy" /></figure>
+                    <div class="post-card-body">
+                        <p class="post-meta"><span class="post-cat">On-premise AI</span> · <time datetime="2026-11-03">3 November 2026</time></p>
+                        <h3>How to size GPU hardware for an on-premise LLM</h3>
+                        <p>A practical guide to sizing GPU servers for a private, on-premise large language model: model size, quantisation, memory, concurrent users and response time, with worked examples.</p>
+                        <span class="link-arrow">Read article</span>
+                    </div>
+                </a>
+            </article>
+        </div>
+    </div>
+</section>
+</main>
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <img src="../../assets/img/logo-white.png" alt="Verificer" width="1200" height="420" loading="lazy" />
+                <p>Forward deployed AI engineering. Custom AI agents, MCP servers and private LLMs inside your own infrastructure, plus AI-assisted carbon reporting.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="../../#services">Forward deployed engineers</a></li>
+                    <li><a href="../../#services">Custom AI agents</a></li>
+                    <li><a href="../../#services">MCP server development</a></li>
+                    <li><a href="../../#on-premise">On-premise LLM deployment</a></li>
+                    <li><a href="../../#governance">AI governance</a></li>
+                    <li><a href="../../#carbon">Carbon reporting</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Industries</h4>
+                <ul>
+                    <li><a href="../../#industries">Manufacturing</a></li>
+                    <li><a href="../../#industries">Banking &amp; finance</a></li>
+                    <li><a href="../../#industries">Healthcare</a></li>
+                    <li><a href="../../#industries">Government &amp; GLCs</a></li>
+                    <li><a href="../../#industries">Logistics &amp; energy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="../../#about">About Verificer</a></li>
+                    <li><a href="../../#engagement">How we work</a></li>
+                    <li><a href="../../blog/">Blog</a></li>
+                    <li><a href="https://demo-emas.verificer.com" target="_blank" rel="noopener">EMAS demo</a></li>
+                    <li><a href="https://tracker.verificer.com" target="_blank" rel="noopener">Verificer Tracker</a></li>
+                    <li><a href="../../#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© <span data-year>2026</span> Verificer Sdn. Bhd. Kuala Lumpur · Hong Kong</p>
+            <div class="footer-legal">
+                <a href="../../privacy/">Privacy Policy</a>
+                <a href="../../terms-of-service/">Terms of Service</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="../../assets/js/main.js"></script>
+</body>
+</html>

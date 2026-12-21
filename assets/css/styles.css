@@ -691,3 +691,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--amber); outline
 .tracker-vendors p { color: var(--on-ink-muted); font-size: .95rem; }
 @media (max-width: 960px) { .tracker-inner { grid-template-columns: 1fr; } }
 @media (max-width: 1080px) and (min-width: 961px) { .main-nav ul { gap: 14px; } .main-nav a:not(.btn) { font-size: .82rem; } }
+
+/* Product photos inside articles */
+.product-figure { margin: 2rem 0; background: #fff; border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 16px; }
+.product-figure img { width: 100%; max-height: 460px; object-fit: contain; }
+.product-figure figcaption { font-size: .85rem; color: var(--muted); margin-top: .6rem; text-align: center; }

@@ -68,3 +68,6 @@ llms.txt                       plain-text company summary and article list for A
 To add an article, copy an existing `blog/<slug>/` folder, change the text, the `<title>`, the meta tags
 and the JSON-LD block in its `<head>`, then add a card to `blog/index.html`, a `<url>` to `sitemap.xml`,
 an `<item>` to `blog/feed.xml` and a line to `llms.txt`.
+
+Blog cover photos are also free Unsplash photos in `assets/images/` (one unique photo per article).
+The Supermicro ARS-511GD-NB-LCC product images (`supermicro-ars-511gd-nb-lcc*.jpg`) come from Supermicro's product page.
