@@ -59,7 +59,7 @@
    "inLanguage": "en-MY",
    "articleSection": "On-premise AI",
    "keywords": "GPU sizing LLM, on-premise LLM hardware, private LLM server, LLM VRAM requirements, AI server Malaysia",
-   "wordCount": 490,
+   "wordCount": 528,
    "isPartOf": {
     "@id": "https://verificer.com/blog/#blog"
    },
@@ -197,6 +197,7 @@
 <ul>
 <li><strong>Department assistant (around 50 users):</strong> a 14B model at 8-bit on a single workstation GPU with 48 GB.</li>
 <li><strong>Company-wide assistant and agents (a few hundred users):</strong> a 70B model at 4-bit on two 48 GB or larger data-centre GPUs in one server.</li>
+<li><strong>SME office (one machine for the whole company):</strong> a deskside GB300 system such as the Supermicro ARS-511GD-NB-LCC, with 252 GB of HBM3e GPU memory and 748 GB of coherent memory in total. See <a href="../on-premise-ai-machine-for-sme-office/">private AI for SMEs</a>.</li>
 <li><strong>Bank or group-wide platform:</strong> several GPU servers behind a load balancer, with separate capacity for batch document processing and a standby node for failover.</li>
 </ul>
 
@@ -247,6 +248,17 @@
         <div class="section-head reveal"><p class="eyebrow">Keep reading</p><h2>Related articles</h2></div>
         <div class="post-grid">
             <article class="post-card reveal">
+                <a href="../on-premise-ai-machine-for-sme-office/" class="post-card-link">
+                    <figure class="media post-card-media"><img src="../../assets/images/photo-1680992046626-418f7e910589.jpg" alt="Server rack in a dark data centre" loading="lazy" /></figure>
+                    <div class="post-card-body">
+                        <p class="post-meta"><span class="post-cat">On-premise AI</span> · <time datetime="2026-12-18">18 December 2026</time></p>
+                        <h3>Private AI for SMEs: putting an AI machine in your office</h3>
+                        <p>Why Malaysian SMEs are running private AI on a single machine in their own office, what it can do, how Verificer deploys it, and why we recommend the Supermicro ARS-511GD-NB-LCC Super AI Station.</p>
+                        <span class="link-arrow">Read article</span>
+                    </div>
+                </a>
+            </article>
+            <article class="post-card reveal">
                 <a href="../private-ai-hosting-on-premise-malaysia/" class="post-card-link">
                     <figure class="media post-card-media"><img src="../../assets/images/photo-1680992046626-418f7e910589.jpg" alt="Server rack in a dark data centre" loading="lazy" /></figure>
                     <div class="post-card-body">
@@ -264,17 +276,6 @@
                         <p class="post-meta"><span class="post-cat">Manufacturing</span> · <time datetime="2026-10-06">6 October 2026</time></p>
                         <h3>On-premise AI for Malaysian factories: 6 use cases that keep data inside the plant</h3>
                         <p>Six practical generative AI use cases for manufacturers in Malaysia, from SOP assistants to QC reports and maintenance planning, running on private LLMs so drawings and production data never leave the plant.</p>
-                        <span class="link-arrow">Read article</span>
-                    </div>
-                </a>
-            </article>
-            <article class="post-card reveal">
-                <a href="../custom-ai-agent-development-malaysia/" class="post-card-link">
-                    <figure class="media post-card-media"><img src="../../assets/images/photo-1555066931-4365d14bab8c.jpg" alt="Laptop showing application code" loading="lazy" /></figure>
-                    <div class="post-card-body">
-                        <p class="post-meta"><span class="post-cat">AI agents</span> · <time datetime="2026-07-22">22 July 2026</time></p>
-                        <h3>Custom AI agent development in Malaysia: how we scope, build and govern agents</h3>
-                        <p>A practical look at custom AI agent development for Malaysian enterprises: what an agent is, good first use cases, how agents connect to ERP and banking systems, and how to keep them safe.</p>
                         <span class="link-arrow">Read article</span>
                     </div>
                 </a>
