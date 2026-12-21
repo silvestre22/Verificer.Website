@@ -7,7 +7,7 @@ Key facts:
 - Carbon: ISO 14064-1 greenhouse gas inventories (Scope 1, 2, 3); nature-based carbon projects under Verra VCS with ISO 14064-2 quantification; audit-ready evidence for verification under ISO 14064-3; a forest reserve conservation carbon project in development; a patent application in China (No. 202411239529.9) for AI processing of carbon reduction data from electric transport.
 - Industries: manufacturing, banking and financial services, healthcare, government and GLCs, logistics, energy and utilities.
 - Verificer Tracker (https://tracker.verificer.com): GPS fleet and asset tracking platform in production. One live map refreshed every 2 seconds for vehicles, containers, generators, heavy equipment and vessels, with alerts, route history and monthly billing. Free company registration; the first admin account is free. GPS tracker providers and vendors are welcome to onboard their devices and customers.
-- EMAS (Enterprise Management Agent System): Verificer's library of agents and MCP connectors used as the starting point for client projects. Demo: https://demo-emas.verificer.com
+- EMAS (Enterprise Management Agent System): Verificer's library of agents and MCP connectors used as the starting point for client projects. Try it as Verificer WAIA Agent: https://console-agent.verificer.com
 - Engagement model: discover (about 2 weeks), prototype (4 to 6 weeks), deploy (4 to 8 weeks), operate and extend.
 - Team: around 20 engineers. Cloud partners: Huawei Cloud, Alibaba Cloud.
 - Offices: No 9, Jalan Dafodil 5/3, 42500 Telok Panglima Garang, Selangor, Malaysia (HQ); San Po Kong, Kowloon, Hong Kong.
