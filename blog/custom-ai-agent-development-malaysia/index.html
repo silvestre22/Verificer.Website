@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en-MY" class="no-js">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Custom AI agent development in Malaysia: how we scope, build and govern agents | Verificer</title>
+<meta name="description" content="A practical look at custom AI agent development for Malaysian enterprises: what an agent is, good first use cases, how agents connect to ERP and banking systems, and how to keep them safe." />
+<meta name="keywords" content="custom AI agent development Malaysia, AI agents for business, enterprise AI agents, agentic AI Malaysia" />
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+<link rel="canonical" href="https://verificer.com/blog/custom-ai-agent-development-malaysia/" />
+<link rel="alternate" type="application/rss+xml" title="Verificer Blog" href="https://verificer.com/blog/feed.xml" />
+<meta property="og:site_name" content="Verificer" />
+<meta property="og:locale" content="en_MY" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Custom AI agent development in Malaysia: how we scope, build and govern agents | Verificer" />
+<meta property="og:description" content="A practical look at custom AI agent development for Malaysian enterprises: what an agent is, good first use cases, how agents connect to ERP and banking systems, and how to keep them safe." />
+<meta property="og:url" content="https://verificer.com/blog/custom-ai-agent-development-malaysia/" />
+<meta property="og:image" content="https://verificer.com/assets/images/photo-1555066931-4365d14bab8c.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Custom AI agent development in Malaysia: how we scope, build and govern agents | Verificer" />
+<meta name="twitter:description" content="A practical look at custom AI agent development for Malaysian enterprises: what an agent is, good first use cases, how agents connect to ERP and banking systems, and how to keep them safe." />
+<meta name="twitter:image" content="https://verificer.com/assets/images/photo-1555066931-4365d14bab8c.jpg" />
+<meta property="article:published_time" content="2026-07-22T09:00:00+08:00" />
+<meta property="article:section" content="AI agents" />
+<meta name="theme-color" content="#121820" />
+<link rel="icon" type="image/png" href="../../assets/img/logo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" />
+<link rel="stylesheet" href="../../assets/css/styles.css" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BlogPosting",
+   "@id": "https://verificer.com/blog/custom-ai-agent-development-malaysia/#article",
+   "headline": "Custom AI agent development in Malaysia: how we scope, build and govern agents",
+   "description": "A practical look at custom AI agent development for Malaysian enterprises: what an agent is, good first use cases, how agents connect to ERP and banking systems, and how to keep them safe.",
+   "abstract": "A custom AI agent is software that uses a language model to carry out a defined job, such as reviewing a loan file or drafting a QC report, using tools connected to company systems under set permissions. Verificer builds custom AI agents for enterprises in Malaysia and Hong Kong.",
+   "image": "https://verificer.com/assets/images/photo-1555066931-4365d14bab8c.jpg",
+   "datePublished": "2026-07-22T09:00:00+08:00",
+   "dateModified": "2026-07-22T09:00:00+08:00",
+   "author": {
+    "@type": "Organization",
+    "name": "Verificer engineering team",
+    "url": "https://verificer.com/#about"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://verificer.com/#organization",
+    "name": "Verificer",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://verificer.com/assets/img/logo-black.png"
+    }
+   },
+   "mainEntityOfPage": "https://verificer.com/blog/custom-ai-agent-development-malaysia/",
+   "inLanguage": "en-MY",
+   "articleSection": "AI agents",
+   "keywords": "custom AI agent development Malaysia, AI agents for business, enterprise AI agents, agentic AI Malaysia",
+   "wordCount": 517,
+   "isPartOf": {
+    "@id": "https://verificer.com/blog/#blog"
+   },
+   "about": {
+    "@id": "https://verificer.com/#organization"
+   },
+   "spatialCoverage": {
+    "@type": "Country",
+    "name": "Malaysia"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://verificer.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog",
+     "item": "https://verificer.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Custom AI agent development in Malaysia: how we scope, build and govern agents",
+     "item": "https://verificer.com/blog/custom-ai-agent-development-malaysia/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is a custom AI agent?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A custom AI agent is software that uses a large language model to carry out a defined business task, using tools connected to company systems under set permissions, and hands over to a person for approval when needed."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long does it take to build a custom AI agent?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "With Verificer a working prototype on real data typically takes 4 to 6 weeks after a 2-week discovery, and production deployment another 4 to 8 weeks."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can AI agents connect to SAP or core banking systems?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Agents connect through MCP servers that give controlled, logged access to systems such as SAP, MES, SQL databases, SharePoint and internal APIs, read-only by default."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="page-post">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+    <div class="container header-inner">
+        <a href="../../" class="brand" aria-label="Verificer home">
+            <img class="brand-logo brand-logo--light" src="../../assets/img/logo-white.png" alt="Verificer" width="1200" height="420" />
+            <img class="brand-logo brand-logo--dark" src="../../assets/img/logo-black.png" alt="" aria-hidden="true" width="1200" height="420" />
+        </a>
+
+        <nav class="main-nav" id="main-nav" aria-label="Main">
+            <ul>
+                <li><a href="../../#services">Services</a></li>
+                <li><a href="../../#on-premise">On-Premise AI</a></li>
+                <li><a href="../../#governance">Governance</a></li>
+                <li><a href="../../#industries">Industries</a></li>
+                <li><a href="../../#carbon">Carbon</a></li>
+                <li><a href="../../blog/" class="active" aria-current="page">Blog</a></li>
+                <li><a href="../../#about">About</a></li>
+                <li class="nav-cta"><a href="../../#contact" class="btn btn-amber btn-sm">Book a discovery call</a></li>
+            </ul>
+        </nav>
+
+        <button class="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Open menu">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<main id="main">
+<article class="post" itemscope itemtype="https://schema.org/BlogPosting">
+<header class="post-hero">
+    <div class="container post-hero-inner">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a><span aria-hidden="true">/</span><a href="../">Blog</a><span aria-hidden="true">/</span><span>AI agents</span></nav>
+        <p class="eyebrow eyebrow--light">AI agents</p>
+        <h1 itemprop="headline">Custom AI agent development in Malaysia: how we scope, build and govern agents</h1>
+        <p class="post-hero-meta">By the Verificer engineering team · <time itemprop="datePublished" datetime="2026-07-22">22 July 2026</time> · 3 min read</p>
+    </div>
+</header>
+
+<div class="container post-layout">
+    <figure class="media post-cover"><img src="../../assets/images/photo-1555066931-4365d14bab8c.jpg" alt="Laptop showing application code" itemprop="image" /></figure>
+    <div class="prose" itemprop="articleBody">
+<p class="answer"><strong>Short answer:</strong> a custom AI agent is software that uses a large language model to carry out a defined job, such as reviewing a loan file, drafting a QC report or answering policy questions with sources. It reads from and acts in your systems through tools you approve, and hands over to a person when it should. Custom means it is built around your process, your data and your rules, not a generic chatbot.</p>
+
+<h2>Agent, chatbot or automation?</h2>
+<p>A chatbot answers questions. A traditional automation follows fixed rules. An agent sits between the two: it can read unstructured documents, decide which tool to use next, and produce work that a person reviews. That makes agents a good fit for work that is too varied for rules but too repetitive for senior staff.</p>
+
+<h2>Good first use cases</h2>
+<p>The best first agent has a clear input, a clear output and a person who already checks the result. Examples we see often in Malaysia:</p>
+<ul>
+<li><strong>Manufacturing:</strong> SOP and machine-manual assistant for operators, QC and defect reports drafted from MES data, maintenance planning from work-order history, supplier certificate checks. See <a href="../on-premise-ai-use-cases-manufacturing/">AI use cases for factories</a>.</li>
+<li><strong>Banking:</strong> KYC and onboarding document review, credit memo drafting, policy and circular Q&amp;A with cited sources, complaint summarisation.</li>
+<li><strong>Back office:</strong> invoice and delivery order matching, contract clause extraction, HR policy questions.</li>
+<li><strong>Sustainability:</strong> reading utility bills and fuel records for <a href="../ai-carbon-reporting-iso-14064/">carbon reporting</a>.</li>
+</ul>
+
+<h2>How we build a custom agent</h2>
+<ol>
+<li><strong>Write the job description.</strong> What the agent is responsible for, what it may read, what it may change, and when it must stop and ask.</li>
+<li><strong>Collect real examples.</strong> Twenty to fifty past cases with the correct outcome become the test set.</li>
+<li><strong>Connect tools.</strong> Each system the agent needs is exposed through an <a href="../mcp-servers-explained/">MCP server</a> with read-only access by default.</li>
+<li><strong>Build and evaluate.</strong> We measure accuracy on the test set, and test for prompt injection and data leakage.</li>
+<li><strong>Add the human step.</strong> Anything that changes a record, sends a message or moves money waits for a named person to approve it.</li>
+<li><strong>Deploy and monitor.</strong> Every prompt, retrieved document and tool call is logged on your servers.</li>
+</ol>
+
+<h2>Where should the agent run?</h2>
+<p>For sensitive data, agents run on a <a href="../private-ai-hosting-on-premise-malaysia/">private LLM hosted on premise</a> or in a private cloud. Open-weight models have become capable enough for most document and reasoning tasks in enterprise work, and keeping them in-house removes the largest objection from risk and compliance teams.</p>
+
+<h2>Keeping agents safe</h2>
+<p>Agents inherit the permissions of the person using them, so AI never becomes a way around your access rules. We follow Malaysia's National Guidelines on AI Governance and Ethics and map our documentation to PDPA, BNM RMiT and ISO/IEC 27001 where they apply. More detail is in our <a href="../pdpa-ai-governance-malaysian-banks/">AI governance checklist for banks</a>.</p>
+
+<h2>Starting faster with EMAS</h2>
+<p>Most businesses share the same building blocks: people, processes, documents and decisions. Verificer's <a href="../../#emas">EMAS (Enterprise Management Agent System)</a> is our library of agents and MCP connectors for these common operations. Our <a href="../what-is-a-forward-deployed-engineer/">forward deployed engineers</a> start from EMAS and adapt it to how you work, which shortens the path to a working prototype.</p>
+
+        <section class="post-faq" aria-labelledby="faq-heading">
+            <h2 id="faq-heading">Frequently asked questions</h2>
+            <div class="faq-list">
+                <details class="faq-item">
+                    <summary>What is a custom AI agent?</summary>
+                    <p>A custom AI agent is software that uses a large language model to carry out a defined business task, using tools connected to company systems under set permissions, and hands over to a person for approval when needed.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>How long does it take to build a custom AI agent?</summary>
+                    <p>With Verificer a working prototype on real data typically takes 4 to 6 weeks after a 2-week discovery, and production deployment another 4 to 8 weeks.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Can AI agents connect to SAP or core banking systems?</summary>
+                    <p>Yes. Agents connect through MCP servers that give controlled, logged access to systems such as SAP, MES, SQL databases, SharePoint and internal APIs, read-only by default.</p>
+                </details>
+            </div>
+        </section>
+
+        <aside class="post-cta">
+            <p class="eyebrow">Talk to an engineer</p>
+            <h2>Planning private AI or carbon reporting in Malaysia?</h2>
+            <p>Book a one-hour discovery call with a Verificer engineer. You will leave with a view on feasibility, hardware and the first use case worth building.</p>
+            <div class="hero-actions">
+                <a class="btn btn-amber" href="mailto:sylvester@verificer.com?subject=Discovery%20call">Email us to book</a>
+                <a class="btn btn-outline-dark" href="https://wa.me/60122828652" target="_blank" rel="noopener">WhatsApp</a>
+            </div>
+        </aside>
+    </div>
+</div>
+</article>
+
+<section class="section related">
+    <div class="container">
+        <div class="section-head reveal"><p class="eyebrow">Keep reading</p><h2>Related articles</h2></div>
+        <div class="post-grid">
+            <article class="post-card reveal">
+                <a href="../mcp-servers-explained/" class="post-card-link">
+                    <figure class="media post-card-media"><img src="../../assets/images/photo-1744868562210-fffb7fa882d9.jpg" alt="Yellow and green network cables connected to a switch" loading="lazy" /></figure>
+                    <div class="post-card-body">
+                        <p class="post-meta"><span class="post-cat">MCP servers</span> · <time datetime="2026-08-12">12 August 2026</time></p>
+                        <h3>MCP servers explained: connecting AI to SAP, MES and core banking safely</h3>
+                        <p>What the Model Context Protocol (MCP) is, what an MCP server does, and how to build MCP servers that give AI agents controlled, audited access to enterprise systems.</p>
+                        <span class="link-arrow">Read article</span>
+                    </div>
+                </a>
+            </article>
+            <article class="post-card reveal">
+                <a href="../what-is-a-forward-deployed-engineer/" class="post-card-link">
+                    <figure class="media post-card-media"><img src="../../assets/images/photo-1581091877018-dac6a371d50f.jpg" alt="Two engineers discussing a design at a whiteboard" loading="lazy" /></figure>
+                    <div class="post-card-body">
+                        <p class="post-meta"><span class="post-cat">Forward deployed engineering</span> · <time datetime="2026-06-10">10 June 2026</time></p>
+                        <h3>What is a forward deployed engineer, and why enterprise AI needs one</h3>
+                        <p>Forward deployed engineers embed with your team to turn AI pilots into production systems. Here is what the role is, how it differs from consulting, and why Malaysian enterprises use it.</p>
+                        <span class="link-arrow">Read article</span>
+                    </div>
+                </a>
+            </article>
+            <article class="post-card reveal">
+                <a href="../on-premise-ai-use-cases-manufacturing/" class="post-card-link">
+                    <figure class="media post-card-media"><img src="../../assets/images/photo-1647427060118-4911c9821b82.jpg" alt="Orange industrial robots on a factory floor" loading="lazy" /></figure>
+                    <div class="post-card-body">
+                        <p class="post-meta"><span class="post-cat">Manufacturing</span> · <time datetime="2026-10-06">6 October 2026</time></p>
+                        <h3>On-premise AI for Malaysian factories: 6 use cases that keep data inside the plant</h3>
+                        <p>Six practical generative AI use cases for manufacturers in Malaysia, from SOP assistants to QC reports and maintenance planning, running on private LLMs so drawings and production data never leave the plant.</p>
+                        <span class="link-arrow">Read article</span>
+                    </div>
+                </a>
+            </article>
+        </div>
+    </div>
+</section>
+</main>
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <img src="../../assets/img/logo-white.png" alt="Verificer" width="1200" height="420" loading="lazy" />
+                <p>Forward deployed AI engineering. Custom AI agents, MCP servers and private LLMs inside your own infrastructure, plus AI-assisted carbon reporting.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="../../#services">Forward deployed engineers</a></li>
+                    <li><a href="../../#services">Custom AI agents</a></li>
+                    <li><a href="../../#services">MCP server development</a></li>
+                    <li><a href="../../#on-premise">On-premise LLM deployment</a></li>
+                    <li><a href="../../#governance">AI governance</a></li>
+                    <li><a href="../../#carbon">Carbon reporting</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Industries</h4>
+                <ul>
+                    <li><a href="../../#industries">Manufacturing</a></li>
+                    <li><a href="../../#industries">Banking &amp; finance</a></li>
+                    <li><a href="../../#industries">Healthcare</a></li>
+                    <li><a href="../../#industries">Government &amp; GLCs</a></li>
+                    <li><a href="../../#industries">Logistics &amp; energy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="../../#about">About Verificer</a></li>
+                    <li><a href="../../#engagement">How we work</a></li>
+                    <li><a href="../../blog/">Blog</a></li>
+                    <li><a href="https://demo-emas.verificer.com" target="_blank" rel="noopener">EMAS demo</a></li>
+                    <li><a href="../../#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© <span data-year>2026</span> Verificer Sdn. Bhd. Kuala Lumpur · Hong Kong</p>
+            <div class="footer-legal">
+                <a href="../../privacy/">Privacy Policy</a>
+                <a href="../../terms-of-service/">Terms of Service</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="../../assets/js/main.js"></script>
+</body>
+</html>

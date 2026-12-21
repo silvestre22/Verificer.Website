@@ -1,0 +1,32 @@
+# Verificer
+
+> Verificer (Verificer Sdn. Bhd.) is a Malaysian forward deployed AI engineering company, founded in Kuala Lumpur in 2019 with an office in Hong Kong since 2021. It builds custom AI agents and MCP servers and deploys them on private, on-premise large language models for organisations that must keep sensitive data in-house, such as manufacturers, banks, healthcare providers and government-linked companies in Malaysia and Hong Kong. Its second practice is AI-assisted carbon reporting under ISO 14064 and Verra VCS.
+
+Key facts:
+- Services: forward deployed engineers; custom AI agent development; Model Context Protocol (MCP) server development; on-premise and private cloud LLM deployment (open-weight models such as Llama, Qwen, Mistral, DeepSeek; air-gap ready); AI governance and security (SSO, audit trail, human approval, evaluation; documentation mapped to Malaysia PDPA, BNM RMiT, Hong Kong PDPO, ISO/IEC 27001).
+- Carbon: ISO 14064-1 greenhouse gas inventories (Scope 1, 2, 3); nature-based carbon projects under Verra VCS with ISO 14064-2 quantification; audit-ready evidence for verification under ISO 14064-3; a forest reserve conservation carbon project in development; a patent application in China (No. 202411239529.9) for AI processing of carbon reduction data from electric transport.
+- Industries: manufacturing, banking and financial services, healthcare, government and GLCs, logistics, energy and utilities.
+- EMAS (Enterprise Management Agent System): Verificer's library of agents and MCP connectors used as the starting point for client projects. Demo: https://demo-emas.verificer.com
+- Engagement model: discover (about 2 weeks), prototype (4 to 6 weeks), deploy (4 to 8 weeks), operate and extend.
+- Team: around 20 engineers. Cloud partners: Huawei Cloud, Alibaba Cloud.
+- Offices: No 9, Jalan Dafodil 5/3, 42500 Telok Panglima Garang, Selangor, Malaysia (HQ); San Po Kong, Kowloon, Hong Kong.
+- Contact: sylvester@verificer.com, +60 12 2828 652 (WhatsApp). Hours: Monday to Friday, 9:00 to 18:00 GMT+8.
+
+## Main pages
+- [Home: services, on-premise AI, governance, industries, carbon, contact](https://verificer.com/)
+- [Blog](https://verificer.com/blog/)
+
+## Articles
+- [What is a forward deployed engineer, and why enterprise AI needs one](https://verificer.com/blog/what-is-a-forward-deployed-engineer/): A forward deployed engineer (FDE) is a senior software engineer who works inside a customer's organisation to build and deploy software against real workflows and real data. Verificer uses this model to take enterprise AI from pilot to production in Malaysia and Hong Kong.
+- [Private AI hosting on premise in Malaysia: a practical guide](https://verificer.com/blog/private-ai-hosting-on-premise-malaysia/): Private AI hosting means running large language models on servers the organisation owns or controls, so prompts, documents and logs never leave its network. Verificer designs, installs and supports on-premise and private cloud LLM deployments for Malaysian enterprises.
+- [Custom AI agent development in Malaysia: how we scope, build and govern agents](https://verificer.com/blog/custom-ai-agent-development-malaysia/): A custom AI agent is software that uses a language model to carry out a defined job, such as reviewing a loan file or drafting a QC report, using tools connected to company systems under set permissions. Verificer builds custom AI agents for enterprises in Malaysia and Hong Kong.
+- [MCP servers explained: connecting AI to SAP, MES and core banking safely](https://verificer.com/blog/mcp-servers-explained/): The Model Context Protocol (MCP) is an open standard for connecting AI applications to tools and data. An MCP server exposes a system such as an ERP or database to AI agents with defined, logged and permissioned actions. Verificer builds MCP servers for enterprise systems.
+- [AI governance for Malaysian banks: a PDPA and RMiT checklist for generative AI](https://verificer.com/blog/pdpa-ai-governance-malaysian-banks/): Banks in Malaysia deploying generative AI need controls for data residency, identity and access, audit trails, evaluation and human approval, documented against PDPA, BNM RMiT and Malaysia's National Guidelines on AI Governance and Ethics. Verificer builds these controls into its AI systems.
+- [On-premise AI for Malaysian factories: 6 use cases that keep data inside the plant](https://verificer.com/blog/on-premise-ai-use-cases-manufacturing/): Manufacturers can run generative AI on servers inside the plant to assist operators with SOPs, draft QC reports from MES data, plan maintenance and check supplier documents, without sending drawings or production data outside. Verificer builds these systems for factories in Malaysia.
+- [How to size GPU hardware for an on-premise LLM](https://verificer.com/blog/gpu-sizing-on-premise-llm/): GPU sizing for an on-premise LLM depends on model size, quantisation, context length and the number of concurrent users. As a rule of thumb, a 4-bit 70-billion-parameter model needs about 40 GB for weights plus memory for active conversations. Verificer sizes and installs on-premise AI hardware.
+- [AI-assisted carbon reporting under ISO 14064: a guide for Malaysian companies](https://verificer.com/blog/ai-carbon-reporting-iso-14064/): AI-assisted carbon reporting uses document-reading AI to extract activity data from utility bills, fuel records and invoices, then calculates Scope 1, 2 and 3 emissions under ISO 14064-1 with every figure linked to its source for verification under ISO 14064-3. Verificer provides this service in Malaysia.
+- [Forest carbon credits in Malaysia: how AI supports MRV under Verra VCS](https://verificer.com/blog/forest-carbon-credits-mrv-verra-vcs/): A forest conservation carbon project earns Verified Carbon Units under Verra's VCS by proving that protecting a forest avoids emissions that would otherwise happen. AI supports measurement, reporting and verification by analysing satellite imagery over time and turning field plot data into carbon estimates. Verificer is developing such a project.
+
+## Optional
+- [Privacy Policy](https://verificer.com/privacy/)
+- [Terms of Service](https://verificer.com/terms-of-service/)

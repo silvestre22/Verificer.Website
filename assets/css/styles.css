@@ -554,3 +554,108 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--amber); outline
 @media (max-width: 960px) {
   .hero { background-image: linear-gradient(rgba(18, 24, 32, .9), rgba(18, 24, 32, .95)), var(--hero-img, none); }
 }
+
+/* ==========================================================
+   Blog, articles and FAQ
+   ========================================================== */
+.btn-outline-dark { color: var(--text); border-color: rgba(18, 24, 32, .3); }
+.btn-outline-dark:hover { border-color: var(--text); background: rgba(18, 24, 32, .04); }
+
+/* Dark page heading for the blog index and articles */
+.post-hero { background: var(--ink); color: var(--on-ink); padding: calc(var(--header-h) + 56px) 0 56px; position: relative; overflow: hidden; }
+.post-hero::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background-image: linear-gradient(rgba(255, 255, 255, .04) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, .04) 1px, transparent 1px);
+  background-size: 48px 48px; mask-image: linear-gradient(90deg, transparent, #000 60%);
+}
+.post-hero-inner { position: relative; display: grid; gap: 1rem; max-width: 880px; }
+.post-hero h1 { font-family: var(--font-display); font-weight: 800; font-size: clamp(2rem, 4.6vw, 3.3rem); letter-spacing: -.03em; color: #fff; line-height: 1.08; }
+.post-hero-meta { font-family: var(--font-mono); font-size: .82rem; color: var(--on-ink-muted); }
+.crumbs { display: flex; flex-wrap: wrap; gap: 8px; font-size: .85rem; color: var(--on-ink-muted); }
+.crumbs a { color: var(--on-ink-muted); text-decoration: none; }
+.crumbs a:hover { color: var(--amber); }
+
+/* Article cards */
+.post-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.post-card { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius-lg); overflow: hidden; transition: box-shadow .3s var(--ease), transform .3s var(--ease); }
+.post-card:hover { box-shadow: var(--shadow); transform: translateY(-3px); }
+.post-card-link { display: grid; height: 100%; grid-template-rows: auto 1fr; text-decoration: none; color: inherit; }
+.post-card-media { aspect-ratio: 16 / 9; }
+.post-card:hover .media img, .post-feature:hover .media img { transform: scale(1.04); }
+.post-card-body { padding: 22px 24px 26px; display: grid; gap: .6rem; align-content: start; }
+.post-card-body h3 { font-size: 1.12rem; }
+.post-card-body p:not(.post-meta) { color: var(--muted); font-size: .95rem; }
+.post-card-body .link-arrow, .post-feature-body .link-arrow { justify-self: start; margin-top: .6rem; }
+.post-meta { font-family: var(--font-mono); font-size: .74rem; letter-spacing: .04em; color: var(--muted); }
+.post-cat { color: var(--amber-deep); text-transform: uppercase; letter-spacing: .1em; }
+
+.blog-list { background: var(--mist); }
+.post-feature { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius-lg); overflow: hidden; margin-bottom: 20px; }
+.post-feature-link { display: grid; grid-template-columns: 1.1fr 1fr; text-decoration: none; color: inherit; }
+.post-feature-media { min-height: 320px; }
+.post-feature-body { padding: clamp(28px, 4vw, 48px); display: grid; gap: .9rem; align-content: center; }
+.post-feature-body h2 { font-size: clamp(1.5rem, 2.6vw, 2.1rem); }
+.post-feature-body p:not(.post-meta) { color: var(--muted); }
+
+/* Article body */
+.post-layout { max-width: 820px; padding-block: 0 clamp(56px, 8vw, 96px); }
+.post-cover { aspect-ratio: 16 / 8; border-radius: var(--radius-lg); margin: -28px 0 48px; position: relative; box-shadow: var(--shadow); }
+.prose { font-size: 1.06rem; line-height: 1.8; }
+.prose > * + * { margin-top: 1.15rem; }
+.prose h2 { font-size: clamp(1.45rem, 2.4vw, 1.85rem); margin-top: 2.8rem; }
+.prose h3 { font-size: 1.15rem; margin-top: 1.8rem; }
+.prose ul, .prose ol { padding-left: 1.4rem; display: grid; gap: .5rem; }
+.prose ul { list-style: disc; }
+.prose ol { list-style: decimal; }
+.prose li::marker { color: var(--amber-deep); }
+.prose a { color: var(--amber-deep); text-underline-offset: 3px; }
+.prose code { font-family: var(--font-mono); font-size: .88em; background: var(--mist); padding: .1em .35em; border-radius: 4px; }
+.prose .answer { background: var(--amber-tint); border-left: 3px solid var(--amber); padding: 18px 22px; border-radius: 0 var(--radius) var(--radius) 0; }
+.prose .note { font-size: .92rem; color: var(--muted); font-style: italic; }
+.table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); }
+.prose table { width: 100%; border-collapse: collapse; font-size: .94rem; line-height: 1.5; }
+.prose th, .prose td { padding: 12px 14px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+.prose thead th { background: var(--mist); font-weight: 600; }
+.prose tbody tr:last-child td { border-bottom: 0; }
+.prose td:first-child { font-weight: 600; }
+
+.post-faq { margin-top: 3.2rem !important; }
+.post-cta { margin-top: 3rem !important; background: var(--mist); border: 1px solid var(--line); border-top: 3px solid var(--amber); border-radius: var(--radius-lg); padding: clamp(24px, 4vw, 40px); display: grid; gap: .8rem; }
+.post-cta h2 { margin-top: 0; }
+.post-cta .hero-actions { margin-top: .6rem; }
+.prose .post-cta a.btn { text-decoration: none; }
+.prose .post-cta a.btn-amber { color: var(--ink); }
+.related { background: var(--mist); }
+
+/* FAQ (home page and articles) */
+.faq-inner { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(40px, 6vw, 96px); align-items: start; }
+.faq-head { position: sticky; top: calc(var(--header-h) + 32px); display: grid; gap: 1.1rem; }
+.faq-list { border-top: 1px solid var(--line); }
+.faq-item { border-bottom: 1px solid var(--line); }
+.faq-item summary {
+  cursor: pointer; list-style: none; padding: 20px 40px 20px 0; position: relative;
+  font-weight: 600; font-size: 1.04rem; line-height: 1.4;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after {
+  content: "+"; position: absolute; right: 4px; top: 50%; transform: translateY(-50%);
+  font-family: var(--font-mono); font-size: 1.4rem; color: var(--amber-deep); transition: transform .25s var(--ease);
+}
+.faq-item[open] summary::after { transform: translateY(-50%) rotate(45deg); }
+.faq-item summary:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
+.faq-item p { padding: 0 40px 22px 0; color: var(--muted); margin: 0 !important; }
+.insights { background: var(--paper); }
+.faq { background: var(--mist); }
+.lead .link-arrow { margin-top: 0; margin-left: .3rem; }
+
+@media (max-width: 960px) {
+  .post-grid { grid-template-columns: 1fr 1fr; }
+  .post-feature-link, .faq-inner { grid-template-columns: 1fr; }
+  .post-feature-media { min-height: 0; aspect-ratio: 16 / 9; }
+  .faq-head { position: static; }
+}
+@media (max-width: 600px) {
+  .post-grid { grid-template-columns: 1fr; }
+  .post-cover { margin-top: 0; border-radius: 0; width: calc(100% + 32px); margin-left: -16px; box-shadow: none; }
+  .prose { font-size: 1rem; }
+}

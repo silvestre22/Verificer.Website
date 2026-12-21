@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en-MY" class="no-js">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>How to size GPU hardware for an on-premise LLM | Verificer</title>
+<meta name="description" content="A practical guide to sizing GPU servers for a private, on-premise large language model: model size, quantisation, memory, concurrent users and response time, with worked examples." />
+<meta name="keywords" content="GPU sizing LLM, on-premise LLM hardware, private LLM server, LLM VRAM requirements, AI server Malaysia" />
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+<link rel="canonical" href="https://verificer.com/blog/gpu-sizing-on-premise-llm/" />
+<link rel="alternate" type="application/rss+xml" title="Verificer Blog" href="https://verificer.com/blog/feed.xml" />
+<meta property="og:site_name" content="Verificer" />
+<meta property="og:locale" content="en_MY" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="How to size GPU hardware for an on-premise LLM | Verificer" />
+<meta property="og:description" content="A practical guide to sizing GPU servers for a private, on-premise large language model: model size, quantisation, memory, concurrent users and response time, with worked examples." />
+<meta property="og:url" content="https://verificer.com/blog/gpu-sizing-on-premise-llm/" />
+<meta property="og:image" content="https://verificer.com/assets/images/photo-1680992046626-418f7e910589.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="How to size GPU hardware for an on-premise LLM | Verificer" />
+<meta name="twitter:description" content="A practical guide to sizing GPU servers for a private, on-premise large language model: model size, quantisation, memory, concurrent users and response time, with worked examples." />
+<meta name="twitter:image" content="https://verificer.com/assets/images/photo-1680992046626-418f7e910589.jpg" />
+<meta property="article:published_time" content="2026-11-03T09:00:00+08:00" />
+<meta property="article:section" content="On-premise AI" />
+<meta name="theme-color" content="#121820" />
+<link rel="icon" type="image/png" href="../../assets/img/logo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" />
+<link rel="stylesheet" href="../../assets/css/styles.css" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BlogPosting",
+   "@id": "https://verificer.com/blog/gpu-sizing-on-premise-llm/#article",
+   "headline": "How to size GPU hardware for an on-premise LLM",
+   "description": "A practical guide to sizing GPU servers for a private, on-premise large language model: model size, quantisation, memory, concurrent users and response time, with worked examples.",
+   "abstract": "GPU sizing for an on-premise LLM depends on model size, quantisation, context length and the number of concurrent users. As a rule of thumb, a 4-bit 70-billion-parameter model needs about 40 GB for weights plus memory for active conversations. Verificer sizes and installs on-premise AI hardware.",
+   "image": "https://verificer.com/assets/images/photo-1680992046626-418f7e910589.jpg",
+   "datePublished": "2026-11-03T09:00:00+08:00",
+   "dateModified": "2026-11-03T09:00:00+08:00",
+   "author": {
+    "@type": "Organization",
+    "name": "Verificer engineering team",
+    "url": "https://verificer.com/#about"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://verificer.com/#organization",
+    "name": "Verificer",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://verificer.com/assets/img/logo-black.png"
+    }
+   },
+   "mainEntityOfPage": "https://verificer.com/blog/gpu-sizing-on-premise-llm/",
+   "inLanguage": "en-MY",
+   "articleSection": "On-premise AI",
+   "keywords": "GPU sizing LLM, on-premise LLM hardware, private LLM server, LLM VRAM requirements, AI server Malaysia",
+   "wordCount": 490,
+   "isPartOf": {
+    "@id": "https://verificer.com/blog/#blog"
+   },
+   "about": {
+    "@id": "https://verificer.com/#organization"
+   },
+   "spatialCoverage": {
+    "@type": "Country",
+    "name": "Malaysia"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://verificer.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog",
+     "item": "https://verificer.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "How to size GPU hardware for an on-premise LLM",
+     "item": "https://verificer.com/blog/gpu-sizing-on-premise-llm/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How much GPU memory does a 70B LLM need?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "About 140 GB at 16-bit, 70 GB at 8-bit and 40 GB at 4-bit for the weights alone, plus additional memory for the KV cache of active conversations."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can a small company run an LLM on premise?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. A single GPU workstation can serve a 7B to 14B model for a department of dozens of users, which is enough for many document and Q&A tasks."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which software serves LLMs on premise?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Common inference servers include vLLM, Hugging Face TGI and llama.cpp. Verificer chooses based on the model, hardware and number of concurrent users."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="page-post">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+    <div class="container header-inner">
+        <a href="../../" class="brand" aria-label="Verificer home">
+            <img class="brand-logo brand-logo--light" src="../../assets/img/logo-white.png" alt="Verificer" width="1200" height="420" />
+            <img class="brand-logo brand-logo--dark" src="../../assets/img/logo-black.png" alt="" aria-hidden="true" width="1200" height="420" />
+        </a>
+
+        <nav class="main-nav" id="main-nav" aria-label="Main">
+            <ul>
+                <li><a href="../../#services">Services</a></li>
+                <li><a href="../../#on-premise">On-Premise AI</a></li>
+                <li><a href="../../#governance">Governance</a></li>
+                <li><a href="../../#industries">Industries</a></li>
+                <li><a href="../../#carbon">Carbon</a></li>
+                <li><a href="../../blog/" class="active" aria-current="page">Blog</a></li>
+                <li><a href="../../#about">About</a></li>
+                <li class="nav-cta"><a href="../../#contact" class="btn btn-amber btn-sm">Book a discovery call</a></li>
+            </ul>
+        </nav>
+
+        <button class="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Open menu">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<main id="main">
+<article class="post" itemscope itemtype="https://schema.org/BlogPosting">
+<header class="post-hero">
+    <div class="container post-hero-inner">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a><span aria-hidden="true">/</span><a href="../">Blog</a><span aria-hidden="true">/</span><span>On-premise AI</span></nav>
+        <p class="eyebrow eyebrow--light">On-premise AI</p>
+        <h1 itemprop="headline">How to size GPU hardware for an on-premise LLM</h1>
+        <p class="post-hero-meta">By the Verificer engineering team · <time itemprop="datePublished" datetime="2026-11-03">3 November 2026</time> · 3 min read</p>
+    </div>
+</header>
+
+<div class="container post-layout">
+    <figure class="media post-cover"><img src="../../assets/images/photo-1680992046626-418f7e910589.jpg" alt="Server rack in a dark data centre" itemprop="image" /></figure>
+    <div class="prose" itemprop="articleBody">
+<p class="answer"><strong>Short answer:</strong> GPU memory is the first constraint. A model needs roughly <em>parameters × bytes per parameter</em> for its weights, plus extra memory for each active conversation (the KV cache). At 4-bit quantisation, an 8B model needs about 5 GB for weights and a 70B model about 40 GB. Add headroom for context and concurrent users, then check that throughput meets your response-time target.</p>
+
+<h2>Step 1: pick the smallest model that does the job</h2>
+<p>Bigger is not always better. For extraction, classification and retrieval-based Q&amp;A over your documents, a well-chosen 7B to 14B model is often enough. Complex reasoning, long reports and multi-step agents benefit from 30B to 70B models. We test candidates on your own cases before buying hardware.</p>
+
+<h2>Step 2: calculate memory for the weights</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Model size</th><th>16-bit</th><th>8-bit</th><th>4-bit</th></tr></thead>
+<tbody>
+<tr><td>8B parameters</td><td>~16 GB</td><td>~8 GB</td><td>~5 GB</td></tr>
+<tr><td>14B parameters</td><td>~28 GB</td><td>~14 GB</td><td>~8 GB</td></tr>
+<tr><td>32B parameters</td><td>~64 GB</td><td>~32 GB</td><td>~18 GB</td></tr>
+<tr><td>70B parameters</td><td>~140 GB</td><td>~70 GB</td><td>~40 GB</td></tr>
+</tbody></table></div>
+<p>Approximate figures for dense models. Mixture-of-experts models need memory for all experts even though only some are active per token.</p>
+
+<h2>Step 3: add memory for conversations</h2>
+<p>Every active request keeps a KV cache that grows with context length. Long documents and many simultaneous users can need as much memory as the weights themselves. Inference servers such as vLLM manage this cache efficiently, but you still need to budget for it. As a starting point, plan for 30 to 50 percent of GPU memory beyond the weights.</p>
+
+<h2>Step 4: estimate concurrent users, not total users</h2>
+<p>A company of 1,000 staff rarely has more than a few dozen requests running at the same moment. Batch jobs, such as processing a month of invoices, can run overnight. We size for the busiest hour, not the head count.</p>
+
+<h2>Worked examples</h2>
+<ul>
+<li><strong>Department assistant (around 50 users):</strong> a 14B model at 8-bit on a single workstation GPU with 48 GB.</li>
+<li><strong>Company-wide assistant and agents (a few hundred users):</strong> a 70B model at 4-bit on two 48 GB or larger data-centre GPUs in one server.</li>
+<li><strong>Bank or group-wide platform:</strong> several GPU servers behind a load balancer, with separate capacity for batch document processing and a standby node for failover.</li>
+</ul>
+
+<h2>Other things that matter</h2>
+<ul>
+<li><strong>Power and cooling.</strong> GPU servers draw far more power than typical servers. Check your server room before ordering.</li>
+<li><strong>Storage</strong> for models, document indexes and audit logs, with backup.</li>
+<li><strong>Networking</strong> to the systems your agents use through <a href="../mcp-servers-explained/">MCP servers</a>.</li>
+<li><strong>Private cloud as an alternative.</strong> If you do not want to run hardware, GPU instances in a private cloud tenancy are an option. Verificer works with Huawei Cloud and Alibaba Cloud.</li>
+</ul>
+
+<h2>Get a sizing estimate</h2>
+<p>Hardware sizing is part of the discovery stage of every Verificer engagement. Tell us your use cases, users and response-time targets, and we will recommend a model and hardware before you buy anything. Read the wider <a href="../private-ai-hosting-on-premise-malaysia/">guide to private AI hosting on premise in Malaysia</a>.</p>
+
+        <section class="post-faq" aria-labelledby="faq-heading">
+            <h2 id="faq-heading">Frequently asked questions</h2>
+            <div class="faq-list">
+                <details class="faq-item">
+                    <summary>How much GPU memory does a 70B LLM need?</summary>
+                    <p>About 140 GB at 16-bit, 70 GB at 8-bit and 40 GB at 4-bit for the weights alone, plus additional memory for the KV cache of active conversations.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Can a small company run an LLM on premise?</summary>
+                    <p>Yes. A single GPU workstation can serve a 7B to 14B model for a department of dozens of users, which is enough for many document and Q&amp;A tasks.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Which software serves LLMs on premise?</summary>
+                    <p>Common inference servers include vLLM, Hugging Face TGI and llama.cpp. Verificer chooses based on the model, hardware and number of concurrent users.</p>
+                </details>
+            </div>
+        </section>
+
+        <aside class="post-cta">
+            <p class="eyebrow">Talk to an engineer</p>
+            <h2>Planning private AI or carbon reporting in Malaysia?</h2>
+            <p>Book a one-hour discovery call with a Verificer engineer. You will leave with a view on feasibility, hardware and the first use case worth building.</p>
+            <div class="hero-actions">
+                <a class="btn btn-amber" href="mailto:sylvester@verificer.com?subject=Discovery%20call">Email us to book</a>
+                <a class="btn btn-outline-dark" href="https://wa.me/60122828652" target="_blank" rel="noopener">WhatsApp</a>
+            </div>
+        </aside>
+    </div>
+</div>
+</article>
+
+<section class="section related">
+    <div class="container">
+        <div class="section-head reveal"><p class="eyebrow">Keep reading</p><h2>Related articles</h2></div>
+        <div class="post-grid">
+            <article class="post-card reveal">
+                <a href="../private-ai-hosting-on-premise-malaysia/" class="post-card-link">
+                    <figure class="media post-card-media"><img src="../../assets/images/photo-1680992046626-418f7e910589.jpg" alt="Server rack in a dark data centre" loading="lazy" /></figure>
+                    <div class="post-card-body">
+                        <p class="post-meta"><span class="post-cat">On-premise AI</span> · <time datetime="2026-07-01">1 July 2026</time></p>
+                        <h3>Private AI hosting on premise in Malaysia: a practical guide</h3>
+                        <p>How Malaysian enterprises run large language models on their own servers: why on-premise AI, which open-weight models, what hardware, how it meets PDPA, and what it costs to plan.</p>
+                        <span class="link-arrow">Read article</span>
+                    </div>
+                </a>
+            </article>
+            <article class="post-card reveal">
+                <a href="../on-premise-ai-use-cases-manufacturing/" class="post-card-link">
+                    <figure class="media post-card-media"><img src="../../assets/images/photo-1647427060118-4911c9821b82.jpg" alt="Orange industrial robots on a factory floor" loading="lazy" /></figure>
+                    <div class="post-card-body">
+                        <p class="post-meta"><span class="post-cat">Manufacturing</span> · <time datetime="2026-10-06">6 October 2026</time></p>
+                        <h3>On-premise AI for Malaysian factories: 6 use cases that keep data inside the plant</h3>
+                        <p>Six practical generative AI use cases for manufacturers in Malaysia, from SOP assistants to QC reports and maintenance planning, running on private LLMs so drawings and production data never leave the plant.</p>
+                        <span class="link-arrow">Read article</span>
+                    </div>
+                </a>
+            </article>
+            <article class="post-card reveal">
+                <a href="../custom-ai-agent-development-malaysia/" class="post-card-link">
+                    <figure class="media post-card-media"><img src="../../assets/images/photo-1555066931-4365d14bab8c.jpg" alt="Laptop showing application code" loading="lazy" /></figure>
+                    <div class="post-card-body">
+                        <p class="post-meta"><span class="post-cat">AI agents</span> · <time datetime="2026-07-22">22 July 2026</time></p>
+                        <h3>Custom AI agent development in Malaysia: how we scope, build and govern agents</h3>
+                        <p>A practical look at custom AI agent development for Malaysian enterprises: what an agent is, good first use cases, how agents connect to ERP and banking systems, and how to keep them safe.</p>
+                        <span class="link-arrow">Read article</span>
+                    </div>
+                </a>
+            </article>
+        </div>
+    </div>
+</section>
+</main>
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <img src="../../assets/img/logo-white.png" alt="Verificer" width="1200" height="420" loading="lazy" />
+                <p>Forward deployed AI engineering. Custom AI agents, MCP servers and private LLMs inside your own infrastructure, plus AI-assisted carbon reporting.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="../../#services">Forward deployed engineers</a></li>
+                    <li><a href="../../#services">Custom AI agents</a></li>
+                    <li><a href="../../#services">MCP server development</a></li>
+                    <li><a href="../../#on-premise">On-premise LLM deployment</a></li>
+                    <li><a href="../../#governance">AI governance</a></li>
+                    <li><a href="../../#carbon">Carbon reporting</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Industries</h4>
+                <ul>
+                    <li><a href="../../#industries">Manufacturing</a></li>
+                    <li><a href="../../#industries">Banking &amp; finance</a></li>
+                    <li><a href="../../#industries">Healthcare</a></li>
+                    <li><a href="../../#industries">Government &amp; GLCs</a></li>
+                    <li><a href="../../#industries">Logistics &amp; energy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="../../#about">About Verificer</a></li>
+                    <li><a href="../../#engagement">How we work</a></li>
+                    <li><a href="../../blog/">Blog</a></li>
+                    <li><a href="https://demo-emas.verificer.com" target="_blank" rel="noopener">EMAS demo</a></li>
+                    <li><a href="../../#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© <span data-year>2026</span> Verificer Sdn. Bhd. Kuala Lumpur · Hong Kong</p>
+            <div class="footer-legal">
+                <a href="../../privacy/">Privacy Policy</a>
+                <a href="../../terms-of-service/">Terms of Service</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="../../assets/js/main.js"></script>
+</body>
+</html>

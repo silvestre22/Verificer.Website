@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en-MY" class="no-js">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>MCP servers explained: connecting AI to SAP, MES and core banking safely | Verificer</title>
+<meta name="description" content="What the Model Context Protocol (MCP) is, what an MCP server does, and how to build MCP servers that give AI agents controlled, audited access to enterprise systems." />
+<meta name="keywords" content="MCP server development, Model Context Protocol, MCP server Malaysia, connect AI to SAP, enterprise AI integration" />
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+<link rel="canonical" href="https://verificer.com/blog/mcp-servers-explained/" />
+<link rel="alternate" type="application/rss+xml" title="Verificer Blog" href="https://verificer.com/blog/feed.xml" />
+<meta property="og:site_name" content="Verificer" />
+<meta property="og:locale" content="en_MY" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="MCP servers explained: connecting AI to SAP, MES and core banking safely | Verificer" />
+<meta property="og:description" content="What the Model Context Protocol (MCP) is, what an MCP server does, and how to build MCP servers that give AI agents controlled, audited access to enterprise systems." />
+<meta property="og:url" content="https://verificer.com/blog/mcp-servers-explained/" />
+<meta property="og:image" content="https://verificer.com/assets/images/photo-1744868562210-fffb7fa882d9.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="MCP servers explained: connecting AI to SAP, MES and core banking safely | Verificer" />
+<meta name="twitter:description" content="What the Model Context Protocol (MCP) is, what an MCP server does, and how to build MCP servers that give AI agents controlled, audited access to enterprise systems." />
+<meta name="twitter:image" content="https://verificer.com/assets/images/photo-1744868562210-fffb7fa882d9.jpg" />
+<meta property="article:published_time" content="2026-08-12T09:00:00+08:00" />
+<meta property="article:section" content="MCP servers" />
+<meta name="theme-color" content="#121820" />
+<link rel="icon" type="image/png" href="../../assets/img/logo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" />
+<link rel="stylesheet" href="../../assets/css/styles.css" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BlogPosting",
+   "@id": "https://verificer.com/blog/mcp-servers-explained/#article",
+   "headline": "MCP servers explained: connecting AI to SAP, MES and core banking safely",
+   "description": "What the Model Context Protocol (MCP) is, what an MCP server does, and how to build MCP servers that give AI agents controlled, audited access to enterprise systems.",
+   "abstract": "The Model Context Protocol (MCP) is an open standard for connecting AI applications to tools and data. An MCP server exposes a system such as an ERP or database to AI agents with defined, logged and permissioned actions. Verificer builds MCP servers for enterprise systems.",
+   "image": "https://verificer.com/assets/images/photo-1744868562210-fffb7fa882d9.jpg",
+   "datePublished": "2026-08-12T09:00:00+08:00",
+   "dateModified": "2026-08-12T09:00:00+08:00",
+   "author": {
+    "@type": "Organization",
+    "name": "Verificer engineering team",
+    "url": "https://verificer.com/#about"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://verificer.com/#organization",
+    "name": "Verificer",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://verificer.com/assets/img/logo-black.png"
+    }
+   },
+   "mainEntityOfPage": "https://verificer.com/blog/mcp-servers-explained/",
+   "inLanguage": "en-MY",
+   "articleSection": "MCP servers",
+   "keywords": "MCP server development, Model Context Protocol, MCP server Malaysia, connect AI to SAP, enterprise AI integration",
+   "wordCount": 522,
+   "isPartOf": {
+    "@id": "https://verificer.com/blog/#blog"
+   },
+   "about": {
+    "@id": "https://verificer.com/#organization"
+   },
+   "spatialCoverage": {
+    "@type": "Country",
+    "name": "Malaysia"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://verificer.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog",
+     "item": "https://verificer.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "MCP servers explained: connecting AI to SAP, MES and core banking safely",
+     "item": "https://verificer.com/blog/mcp-servers-explained/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is an MCP server?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "An MCP server is a service that implements the Model Context Protocol to expose a system's data and actions, such as an ERP, database or document store, to AI applications in a controlled, standard way."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is MCP secure for enterprise use?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "MCP itself is a protocol. Security comes from how the server is built: narrow tools, read-only defaults, the user's own permissions, human approval for writes, full logging and prompt-injection defences."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can MCP work with on-premise LLMs?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. MCP is model-agnostic, so MCP servers work with open-weight models hosted on your own servers as well as with public AI services."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="page-post">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+    <div class="container header-inner">
+        <a href="../../" class="brand" aria-label="Verificer home">
+            <img class="brand-logo brand-logo--light" src="../../assets/img/logo-white.png" alt="Verificer" width="1200" height="420" />
+            <img class="brand-logo brand-logo--dark" src="../../assets/img/logo-black.png" alt="" aria-hidden="true" width="1200" height="420" />
+        </a>
+
+        <nav class="main-nav" id="main-nav" aria-label="Main">
+            <ul>
+                <li><a href="../../#services">Services</a></li>
+                <li><a href="../../#on-premise">On-Premise AI</a></li>
+                <li><a href="../../#governance">Governance</a></li>
+                <li><a href="../../#industries">Industries</a></li>
+                <li><a href="../../#carbon">Carbon</a></li>
+                <li><a href="../../blog/" class="active" aria-current="page">Blog</a></li>
+                <li><a href="../../#about">About</a></li>
+                <li class="nav-cta"><a href="../../#contact" class="btn btn-amber btn-sm">Book a discovery call</a></li>
+            </ul>
+        </nav>
+
+        <button class="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Open menu">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<main id="main">
+<article class="post" itemscope itemtype="https://schema.org/BlogPosting">
+<header class="post-hero">
+    <div class="container post-hero-inner">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a><span aria-hidden="true">/</span><a href="../">Blog</a><span aria-hidden="true">/</span><span>MCP servers</span></nav>
+        <p class="eyebrow eyebrow--light">MCP servers</p>
+        <h1 itemprop="headline">MCP servers explained: connecting AI to SAP, MES and core banking safely</h1>
+        <p class="post-hero-meta">By the Verificer engineering team · <time itemprop="datePublished" datetime="2026-08-12">12 August 2026</time> · 3 min read</p>
+    </div>
+</header>
+
+<div class="container post-layout">
+    <figure class="media post-cover"><img src="../../assets/images/photo-1744868562210-fffb7fa882d9.jpg" alt="Yellow and green network cables connected to a switch" itemprop="image" /></figure>
+    <div class="prose" itemprop="articleBody">
+<p class="answer"><strong>Short answer:</strong> the Model Context Protocol (MCP) is an open standard for connecting AI applications to tools and data sources. An MCP server is a small service that sits in front of one of your systems, such as SAP, an MES, a SQL database or SharePoint, and exposes a defined set of actions that an AI agent may use. Every call can be permission-checked and logged.</p>
+
+<h2>Why MCP matters for enterprises</h2>
+<p>Before MCP, every AI tool needed its own custom integration with every system. MCP replaces that with one common interface. Build an MCP server for your ERP once, and any MCP-compatible assistant or agent can use it, whether it runs on a public model or on a <a href="../private-ai-hosting-on-premise-malaysia/">private LLM in your own data centre</a>. MCP is now supported by the major AI vendors and a large open-source ecosystem, which makes it a safe architectural bet.</p>
+
+<h2>What an MCP server exposes</h2>
+<ul>
+<li><strong>Tools:</strong> actions the AI can call, such as <code>get_work_orders(machine_id)</code> or <code>draft_purchase_request(...)</code>.</li>
+<li><strong>Resources:</strong> data the AI can read, such as a document, a record or a report.</li>
+<li><strong>Prompts:</strong> reusable instructions for common tasks.</li>
+</ul>
+
+<h2>Design rules we follow</h2>
+<ol>
+<li><strong>Read-only by default.</strong> Write actions are added one by one, only where the business approves them.</li>
+<li><strong>Narrow tools, not raw access.</strong> We expose "get open orders for this customer", not "run any SQL". Narrow tools are easier to test and much harder to abuse.</li>
+<li><strong>The user's permissions, not a super-user.</strong> The MCP server acts with the identity of the person using the agent, through your single sign-on.</li>
+<li><strong>Human approval for changes.</strong> Tools that change records, send messages or move money return a draft that a named person approves.</li>
+<li><strong>Log everything.</strong> Each call is recorded with user, time, inputs and outputs, on your servers.</li>
+<li><strong>Defend against prompt injection.</strong> Content read from documents and emails is treated as data, never as instructions, and tool outputs are checked before they reach the model.</li>
+</ol>
+
+<h2>Example: a factory maintenance agent</h2>
+<p>A maintenance planner agent in a Malaysian plant might use three MCP servers: one for the ERP (spare parts and purchase requests), one for the MES (machine status and downtime) and one for the document vault (machine manuals). Asked to plan next week's preventive maintenance, it reads downtime history, checks parts stock, drafts a schedule and raises purchase requests as drafts for the planner to approve. Nothing leaves the plant network. See more <a href="../on-premise-ai-use-cases-manufacturing/">AI use cases for manufacturing</a>.</p>
+
+<h2>Example: a bank policy assistant</h2>
+<p>In a bank, an MCP server over the policy and circular library lets an assistant answer staff questions with citations, while a second, read-only server over the case management system lets it summarise complaints. Both respect the user's existing access rights, which is what lets the risk team sign off. Our <a href="../pdpa-ai-governance-malaysian-banks/">governance checklist for banks</a> covers the controls in more detail.</p>
+
+<h2>MCP server development at Verificer</h2>
+<p>Verificer builds MCP servers for SAP, MES platforms, SQL databases, SharePoint and internal APIs, and our <a href="../../#emas">EMAS</a> library includes connectors for common business operations. We test each server for permission leaks and injection before it goes live, and hand over the code and runbooks to your IT team.</p>
+
+        <section class="post-faq" aria-labelledby="faq-heading">
+            <h2 id="faq-heading">Frequently asked questions</h2>
+            <div class="faq-list">
+                <details class="faq-item">
+                    <summary>What is an MCP server?</summary>
+                    <p>An MCP server is a service that implements the Model Context Protocol to expose a system&#x27;s data and actions, such as an ERP, database or document store, to AI applications in a controlled, standard way.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Is MCP secure for enterprise use?</summary>
+                    <p>MCP itself is a protocol. Security comes from how the server is built: narrow tools, read-only defaults, the user&#x27;s own permissions, human approval for writes, full logging and prompt-injection defences.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Can MCP work with on-premise LLMs?</summary>
+                    <p>Yes. MCP is model-agnostic, so MCP servers work with open-weight models hosted on your own servers as well as with public AI services.</p>
+                </details>
+            </div>
+        </section>
+
+        <aside class="post-cta">
+            <p class="eyebrow">Talk to an engineer</p>
+            <h2>Planning private AI or carbon reporting in Malaysia?</h2>
+            <p>Book a one-hour discovery call with a Verificer engineer. You will leave with a view on feasibility, hardware and the first use case worth building.</p>
+            <div class="hero-actions">
+                <a class="btn btn-amber" href="mailto:sylvester@verificer.com?subject=Discovery%20call">Email us to book</a>
+                <a class="btn btn-outline-dark" href="https://wa.me/60122828652" target="_blank" rel="noopener">WhatsApp</a>
+            </div>
+        </aside>
+    </div>
+</div>
+</article>
+
+<section class="section related">
+    <div class="container">
+        <div class="section-head reveal"><p class="eyebrow">Keep reading</p><h2>Related articles</h2></div>
+        <div class="post-grid">
+            <article class="post-card reveal">
+                <a href="../custom-ai-agent-development-malaysia/" class="post-card-link">
+                    <figure class="media post-card-media"><img src="../../assets/images/photo-1555066931-4365d14bab8c.jpg" alt="Laptop showing application code" loading="lazy" /></figure>
+                    <div class="post-card-body">
+                        <p class="post-meta"><span class="post-cat">AI agents</span> · <time datetime="2026-07-22">22 July 2026</time></p>
+                        <h3>Custom AI agent development in Malaysia: how we scope, build and govern agents</h3>
+                        <p>A practical look at custom AI agent development for Malaysian enterprises: what an agent is, good first use cases, how agents connect to ERP and banking systems, and how to keep them safe.</p>
+                        <span class="link-arrow">Read article</span>
+                    </div>
+                </a>
+            </article>
+            <article class="post-card reveal">
+                <a href="../private-ai-hosting-on-premise-malaysia/" class="post-card-link">
+                    <figure class="media post-card-media"><img src="../../assets/images/photo-1680992046626-418f7e910589.jpg" alt="Server rack in a dark data centre" loading="lazy" /></figure>
+                    <div class="post-card-body">
+                        <p class="post-meta"><span class="post-cat">On-premise AI</span> · <time datetime="2026-07-01">1 July 2026</time></p>
+                        <h3>Private AI hosting on premise in Malaysia: a practical guide</h3>
+                        <p>How Malaysian enterprises run large language models on their own servers: why on-premise AI, which open-weight models, what hardware, how it meets PDPA, and what it costs to plan.</p>
+                        <span class="link-arrow">Read article</span>
+                    </div>
+                </a>
+            </article>
+            <article class="post-card reveal">
+                <a href="../on-premise-ai-use-cases-manufacturing/" class="post-card-link">
+                    <figure class="media post-card-media"><img src="../../assets/images/photo-1647427060118-4911c9821b82.jpg" alt="Orange industrial robots on a factory floor" loading="lazy" /></figure>
+                    <div class="post-card-body">
+                        <p class="post-meta"><span class="post-cat">Manufacturing</span> · <time datetime="2026-10-06">6 October 2026</time></p>
+                        <h3>On-premise AI for Malaysian factories: 6 use cases that keep data inside the plant</h3>
+                        <p>Six practical generative AI use cases for manufacturers in Malaysia, from SOP assistants to QC reports and maintenance planning, running on private LLMs so drawings and production data never leave the plant.</p>
+                        <span class="link-arrow">Read article</span>
+                    </div>
+                </a>
+            </article>
+        </div>
+    </div>
+</section>
+</main>
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <img src="../../assets/img/logo-white.png" alt="Verificer" width="1200" height="420" loading="lazy" />
+                <p>Forward deployed AI engineering. Custom AI agents, MCP servers and private LLMs inside your own infrastructure, plus AI-assisted carbon reporting.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="../../#services">Forward deployed engineers</a></li>
+                    <li><a href="../../#services">Custom AI agents</a></li>
+                    <li><a href="../../#services">MCP server development</a></li>
+                    <li><a href="../../#on-premise">On-premise LLM deployment</a></li>
+                    <li><a href="../../#governance">AI governance</a></li>
+                    <li><a href="../../#carbon">Carbon reporting</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Industries</h4>
+                <ul>
+                    <li><a href="../../#industries">Manufacturing</a></li>
+                    <li><a href="../../#industries">Banking &amp; finance</a></li>
+                    <li><a href="../../#industries">Healthcare</a></li>
+                    <li><a href="../../#industries">Government &amp; GLCs</a></li>
+                    <li><a href="../../#industries">Logistics &amp; energy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="../../#about">About Verificer</a></li>
+                    <li><a href="../../#engagement">How we work</a></li>
+                    <li><a href="../../blog/">Blog</a></li>
+                    <li><a href="https://demo-emas.verificer.com" target="_blank" rel="noopener">EMAS demo</a></li>
+                    <li><a href="../../#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© <span data-year>2026</span> Verificer Sdn. Bhd. Kuala Lumpur · Hong Kong</p>
+            <div class="footer-legal">
+                <a href="../../privacy/">Privacy Policy</a>
+                <a href="../../terms-of-service/">Terms of Service</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="../../assets/js/main.js"></script>
+</body>
+</html>

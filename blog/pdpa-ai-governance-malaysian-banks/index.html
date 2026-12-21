@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en-MY" class="no-js">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AI governance for Malaysian banks: a PDPA and RMiT checklist for generative AI | Verificer</title>
+<meta name="description" content="A practical AI governance checklist for banks and financial institutions in Malaysia deploying generative AI, covering PDPA 2024 amendments, BNM RMiT, data residency, audit trails and human approval." />
+<meta name="keywords" content="AI governance Malaysia, PDPA AI, BNM RMiT generative AI, AI for banks Malaysia, responsible AI Malaysia" />
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+<link rel="canonical" href="https://verificer.com/blog/pdpa-ai-governance-malaysian-banks/" />
+<link rel="alternate" type="application/rss+xml" title="Verificer Blog" href="https://verificer.com/blog/feed.xml" />
+<meta property="og:site_name" content="Verificer" />
+<meta property="og:locale" content="en_MY" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="AI governance for Malaysian banks: a PDPA and RMiT checklist for generative AI | Verificer" />
+<meta property="og:description" content="A practical AI governance checklist for banks and financial institutions in Malaysia deploying generative AI, covering PDPA 2024 amendments, BNM RMiT, data residency, audit trails and human approval." />
+<meta property="og:url" content="https://verificer.com/blog/pdpa-ai-governance-malaysian-banks/" />
+<meta property="og:image" content="https://verificer.com/assets/images/photo-1508062878650-88b52897f298.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="AI governance for Malaysian banks: a PDPA and RMiT checklist for generative AI | Verificer" />
+<meta name="twitter:description" content="A practical AI governance checklist for banks and financial institutions in Malaysia deploying generative AI, covering PDPA 2024 amendments, BNM RMiT, data residency, audit trails and human approval." />
+<meta name="twitter:image" content="https://verificer.com/assets/images/photo-1508062878650-88b52897f298.jpg" />
+<meta property="article:published_time" content="2026-09-02T09:00:00+08:00" />
+<meta property="article:section" content="AI governance" />
+<meta name="theme-color" content="#121820" />
+<link rel="icon" type="image/png" href="../../assets/img/logo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" />
+<link rel="stylesheet" href="../../assets/css/styles.css" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BlogPosting",
+   "@id": "https://verificer.com/blog/pdpa-ai-governance-malaysian-banks/#article",
+   "headline": "AI governance for Malaysian banks: a PDPA and RMiT checklist for generative AI",
+   "description": "A practical AI governance checklist for banks and financial institutions in Malaysia deploying generative AI, covering PDPA 2024 amendments, BNM RMiT, data residency, audit trails and human approval.",
+   "abstract": "Banks in Malaysia deploying generative AI need controls for data residency, identity and access, audit trails, evaluation and human approval, documented against PDPA, BNM RMiT and Malaysia's National Guidelines on AI Governance and Ethics. Verificer builds these controls into its AI systems.",
+   "image": "https://verificer.com/assets/images/photo-1508062878650-88b52897f298.jpg",
+   "datePublished": "2026-09-02T09:00:00+08:00",
+   "dateModified": "2026-09-02T09:00:00+08:00",
+   "author": {
+    "@type": "Organization",
+    "name": "Verificer engineering team",
+    "url": "https://verificer.com/#about"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://verificer.com/#organization",
+    "name": "Verificer",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://verificer.com/assets/img/logo-black.png"
+    }
+   },
+   "mainEntityOfPage": "https://verificer.com/blog/pdpa-ai-governance-malaysian-banks/",
+   "inLanguage": "en-MY",
+   "articleSection": "AI governance",
+   "keywords": "AI governance Malaysia, PDPA AI, BNM RMiT generative AI, AI for banks Malaysia, responsible AI Malaysia",
+   "wordCount": 544,
+   "isPartOf": {
+    "@id": "https://verificer.com/blog/#blog"
+   },
+   "about": {
+    "@id": "https://verificer.com/#organization"
+   },
+   "spatialCoverage": {
+    "@type": "Country",
+    "name": "Malaysia"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://verificer.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog",
+     "item": "https://verificer.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "AI governance for Malaysian banks: a PDPA and RMiT checklist for generative AI",
+     "item": "https://verificer.com/blog/pdpa-ai-governance-malaysian-banks/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Can Malaysian banks use generative AI?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, provided the deployment meets their obligations under PDPA, banking secrecy and BNM's RMiT policy. Private hosting, inherited access rights, full audit logs and human approval make this much easier to demonstrate."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What changed in Malaysia's PDPA in 2024?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The Personal Data Protection (Amendment) Act 2024 introduced mandatory breach notification, data protection officers, direct duties for data processors, data portability and revised cross-border transfer rules, in force in stages during 2025."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is BNM RMiT?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "RMiT is Bank Negara Malaysia's Risk Management in Technology policy document, which sets requirements for financial institutions on technology risk, cyber security, outsourcing and cloud services."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="page-post">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+    <div class="container header-inner">
+        <a href="../../" class="brand" aria-label="Verificer home">
+            <img class="brand-logo brand-logo--light" src="../../assets/img/logo-white.png" alt="Verificer" width="1200" height="420" />
+            <img class="brand-logo brand-logo--dark" src="../../assets/img/logo-black.png" alt="" aria-hidden="true" width="1200" height="420" />
+        </a>
+
+        <nav class="main-nav" id="main-nav" aria-label="Main">
+            <ul>
+                <li><a href="../../#services">Services</a></li>
+                <li><a href="../../#on-premise">On-Premise AI</a></li>
+                <li><a href="../../#governance">Governance</a></li>
+                <li><a href="../../#industries">Industries</a></li>
+                <li><a href="../../#carbon">Carbon</a></li>
+                <li><a href="../../blog/" class="active" aria-current="page">Blog</a></li>
+                <li><a href="../../#about">About</a></li>
+                <li class="nav-cta"><a href="../../#contact" class="btn btn-amber btn-sm">Book a discovery call</a></li>
+            </ul>
+        </nav>
+
+        <button class="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Open menu">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<main id="main">
+<article class="post" itemscope itemtype="https://schema.org/BlogPosting">
+<header class="post-hero">
+    <div class="container post-hero-inner">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a><span aria-hidden="true">/</span><a href="../">Blog</a><span aria-hidden="true">/</span><span>AI governance</span></nav>
+        <p class="eyebrow eyebrow--light">AI governance</p>
+        <h1 itemprop="headline">AI governance for Malaysian banks: a PDPA and RMiT checklist for generative AI</h1>
+        <p class="post-hero-meta">By the Verificer engineering team · <time itemprop="datePublished" datetime="2026-09-02">2 September 2026</time> · 3 min read</p>
+    </div>
+</header>
+
+<div class="container post-layout">
+    <figure class="media post-cover"><img src="../../assets/images/photo-1508062878650-88b52897f298.jpg" alt="Petronas Twin Towers in Kuala Lumpur" itemprop="image" /></figure>
+    <div class="prose" itemprop="articleBody">
+<p class="answer"><strong>Short answer:</strong> to put generative AI into production, a Malaysian bank needs to show where data goes, who can use the AI, what the AI saw and did, how accurate it is, and who approved its actions. In practice that means on-premise or private hosting, single sign-on with inherited permissions, a complete audit log, documented evaluation and human approval for anything that changes records, mapped to PDPA, BNM RMiT and your internal policies.</p>
+<p class="note">This article is general guidance from an engineering team, not legal advice. Check specific obligations with your compliance and legal teams.</p>
+
+<h2>The rules that shape AI in Malaysian banking</h2>
+<ul>
+<li><strong>Personal Data Protection Act 2010 and the 2024 amendments.</strong> The amendments, which came into force in stages during 2025, added mandatory data breach notification, the appointment of data protection officers, direct obligations on data processors, a right to data portability and revised rules for transfers outside Malaysia.</li>
+<li><strong>Bank Negara Malaysia's Risk Management in Technology (RMiT) policy.</strong> Sets expectations on technology risk, cyber security, outsourcing and cloud use, all of which apply to AI systems and their suppliers.</li>
+<li><strong>Banking secrecy</strong> under the Financial Services Act 2013 and Islamic Financial Services Act 2013.</li>
+<li><strong>National Guidelines on AI Governance and Ethics</strong> published by MOSTI in 2024, with principles on fairness, transparency, accountability and human oversight.</li>
+</ul>
+
+<h2>The checklist</h2>
+<h3>1. Data residency and hosting</h3>
+<ul>
+<li>Know exactly where prompts, documents, embeddings and logs are stored.</li>
+<li>Prefer <a href="../private-ai-hosting-on-premise-malaysia/">on-premise or private hosting</a> for customer information, so no customer data goes to a third-party AI provider.</li>
+<li>Confirm no data is used to train anyone else's model.</li>
+</ul>
+<h3>2. Identity and access</h3>
+<ul>
+<li>Integrate with your directory through single sign-on.</li>
+<li>Agents and retrieval must inherit the user's permissions. A teller's assistant must not find documents the teller cannot open.</li>
+</ul>
+<h3>3. Audit trail</h3>
+<ul>
+<li>Log every prompt, retrieved document, tool call and response with user and timestamp.</li>
+<li>Store logs on your servers with the same retention rules as other records.</li>
+</ul>
+<h3>4. Human approval</h3>
+<ul>
+<li>Actions that change records, send customer communications or move money wait for a named approver.</li>
+<li>AI drafts credit memos and summaries. People make decisions.</li>
+</ul>
+<h3>5. Evaluation and testing</h3>
+<ul>
+<li>Test accuracy on your own historical cases before go-live, and repeat when models change.</li>
+<li>Test for prompt injection, data leakage between users and harmful output.</li>
+</ul>
+<h3>6. Supplier and outsourcing controls</h3>
+<ul>
+<li>Treat the AI vendor and any hosting provider as technology outsourcing under your RMiT framework.</li>
+<li>Ask for source code access or escrow, runbooks and a clear exit plan.</li>
+</ul>
+<h3>7. Documentation for the risk committee</h3>
+<ul>
+<li>Model card: which model, version, where it runs, known limits.</li>
+<li>Use case register: purpose, data used, owner, approval steps, review date.</li>
+</ul>
+
+<h2>Good first use cases for banks</h2>
+<p>Start where a person already checks the output: KYC and onboarding document review, credit memo and loan file drafting, policy and circular Q&amp;A with cited sources, and complaint summarisation. These build trust before any customer-facing use. See <a href="../custom-ai-agent-development-malaysia/">how we build custom AI agents</a>.</p>
+
+<h2>How Verificer helps</h2>
+<p>Verificer builds these controls into every system from the start and produces documentation your risk, compliance and audit teams can review, mapped to PDPA, BNM RMiT, Hong Kong PDPO and ISO/IEC 27001 where they apply. Our <a href="../mcp-servers-explained/">MCP servers</a> enforce permissions and log every call, and our <a href="../what-is-a-forward-deployed-engineer/">forward deployed engineers</a> work with your risk team, not around it.</p>
+
+        <section class="post-faq" aria-labelledby="faq-heading">
+            <h2 id="faq-heading">Frequently asked questions</h2>
+            <div class="faq-list">
+                <details class="faq-item">
+                    <summary>Can Malaysian banks use generative AI?</summary>
+                    <p>Yes, provided the deployment meets their obligations under PDPA, banking secrecy and BNM&#x27;s RMiT policy. Private hosting, inherited access rights, full audit logs and human approval make this much easier to demonstrate.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>What changed in Malaysia&#x27;s PDPA in 2024?</summary>
+                    <p>The Personal Data Protection (Amendment) Act 2024 introduced mandatory breach notification, data protection officers, direct duties for data processors, data portability and revised cross-border transfer rules, in force in stages during 2025.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>What is BNM RMiT?</summary>
+                    <p>RMiT is Bank Negara Malaysia&#x27;s Risk Management in Technology policy document, which sets requirements for financial institutions on technology risk, cyber security, outsourcing and cloud services.</p>
+                </details>
+            </div>
+        </section>
+
+        <aside class="post-cta">
+            <p class="eyebrow">Talk to an engineer</p>
+            <h2>Planning private AI or carbon reporting in Malaysia?</h2>
+            <p>Book a one-hour discovery call with a Verificer engineer. You will leave with a view on feasibility, hardware and the first use case worth building.</p>
+            <div class="hero-actions">
+                <a class="btn btn-amber" href="mailto:sylvester@verificer.com?subject=Discovery%20call">Email us to book</a>
+                <a class="btn btn-outline-dark" href="https://wa.me/60122828652" target="_blank" rel="noopener">WhatsApp</a>
+            </div>
+        </aside>
+    </div>
+</div>
+</article>
+
+<section class="section related">
+    <div class="container">
+        <div class="section-head reveal"><p class="eyebrow">Keep reading</p><h2>Related articles</h2></div>
+        <div class="post-grid">
+            <article class="post-card reveal">
+                <a href="../private-ai-hosting-on-premise-malaysia/" class="post-card-link">
+                    <figure class="media post-card-media"><img src="../../assets/images/photo-1680992046626-418f7e910589.jpg" alt="Server rack in a dark data centre" loading="lazy" /></figure>
+                    <div class="post-card-body">
+                        <p class="post-meta"><span class="post-cat">On-premise AI</span> · <time datetime="2026-07-01">1 July 2026</time></p>
+                        <h3>Private AI hosting on premise in Malaysia: a practical guide</h3>
+                        <p>How Malaysian enterprises run large language models on their own servers: why on-premise AI, which open-weight models, what hardware, how it meets PDPA, and what it costs to plan.</p>
+                        <span class="link-arrow">Read article</span>
+                    </div>
+                </a>
+            </article>
+            <article class="post-card reveal">
+                <a href="../mcp-servers-explained/" class="post-card-link">
+                    <figure class="media post-card-media"><img src="../../assets/images/photo-1744868562210-fffb7fa882d9.jpg" alt="Yellow and green network cables connected to a switch" loading="lazy" /></figure>
+                    <div class="post-card-body">
+                        <p class="post-meta"><span class="post-cat">MCP servers</span> · <time datetime="2026-08-12">12 August 2026</time></p>
+                        <h3>MCP servers explained: connecting AI to SAP, MES and core banking safely</h3>
+                        <p>What the Model Context Protocol (MCP) is, what an MCP server does, and how to build MCP servers that give AI agents controlled, audited access to enterprise systems.</p>
+                        <span class="link-arrow">Read article</span>
+                    </div>
+                </a>
+            </article>
+            <article class="post-card reveal">
+                <a href="../custom-ai-agent-development-malaysia/" class="post-card-link">
+                    <figure class="media post-card-media"><img src="../../assets/images/photo-1555066931-4365d14bab8c.jpg" alt="Laptop showing application code" loading="lazy" /></figure>
+                    <div class="post-card-body">
+                        <p class="post-meta"><span class="post-cat">AI agents</span> · <time datetime="2026-07-22">22 July 2026</time></p>
+                        <h3>Custom AI agent development in Malaysia: how we scope, build and govern agents</h3>
+                        <p>A practical look at custom AI agent development for Malaysian enterprises: what an agent is, good first use cases, how agents connect to ERP and banking systems, and how to keep them safe.</p>
+                        <span class="link-arrow">Read article</span>
+                    </div>
+                </a>
+            </article>
+        </div>
+    </div>
+</section>
+</main>
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <img src="../../assets/img/logo-white.png" alt="Verificer" width="1200" height="420" loading="lazy" />
+                <p>Forward deployed AI engineering. Custom AI agents, MCP servers and private LLMs inside your own infrastructure, plus AI-assisted carbon reporting.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="../../#services">Forward deployed engineers</a></li>
+                    <li><a href="../../#services">Custom AI agents</a></li>
+                    <li><a href="../../#services">MCP server development</a></li>
+                    <li><a href="../../#on-premise">On-premise LLM deployment</a></li>
+                    <li><a href="../../#governance">AI governance</a></li>
+                    <li><a href="../../#carbon">Carbon reporting</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Industries</h4>
+                <ul>
+                    <li><a href="../../#industries">Manufacturing</a></li>
+                    <li><a href="../../#industries">Banking &amp; finance</a></li>
+                    <li><a href="../../#industries">Healthcare</a></li>
+                    <li><a href="../../#industries">Government &amp; GLCs</a></li>
+                    <li><a href="../../#industries">Logistics &amp; energy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="../../#about">About Verificer</a></li>
+                    <li><a href="../../#engagement">How we work</a></li>
+                    <li><a href="../../blog/">Blog</a></li>
+                    <li><a href="https://demo-emas.verificer.com" target="_blank" rel="noopener">EMAS demo</a></li>
+                    <li><a href="../../#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© <span data-year>2026</span> Verificer Sdn. Bhd. Kuala Lumpur · Hong Kong</p>
+            <div class="footer-legal">
+                <a href="../../privacy/">Privacy Policy</a>
+                <a href="../../terms-of-service/">Terms of Service</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="../../assets/js/main.js"></script>
+</body>
+</html>

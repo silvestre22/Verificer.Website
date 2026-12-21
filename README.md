@@ -55,3 +55,16 @@ those paths are relative to the stylesheet (`../images/...`).
 | Logistics | 1578575437130-527eed3abbec |
 | Energy | 1508514177221-188b1cf16e9d |
 | Carbon flagship (forest aerial) | 1593069567131-53a0614dde1d |
+
+## Blog and SEO files
+```
+blog/index.html                blog listing
+blog/<slug>/index.html         one folder per article
+blog/feed.xml                  RSS feed
+sitemap.xml                    every page, for Google and Bing
+robots.txt                     allows all search engines and AI assistants, points to the sitemap
+llms.txt                       plain-text company summary and article list for AI assistants
+```
+To add an article, copy an existing `blog/<slug>/` folder, change the text, the `<title>`, the meta tags
+and the JSON-LD block in its `<head>`, then add a card to `blog/index.html`, a `<url>` to `sitemap.xml`,
+an `<item>` to `blog/feed.xml` and a line to `llms.txt`.

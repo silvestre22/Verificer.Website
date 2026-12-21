@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Verificer Blog</title>
+  <link>https://verificer.com/blog/</link>
+  <atom:link href="https://verificer.com/blog/feed.xml" rel="self" type="application/rss+xml" />
+  <description>Private AI, custom AI agents, MCP servers and AI-assisted carbon reporting in Malaysia.</description>
+  <language>en-my</language>
+  <item>
+    <title>Forest carbon credits in Malaysia: how AI supports MRV under Verra VCS</title>
+    <link>https://verificer.com/blog/forest-carbon-credits-mrv-verra-vcs/</link>
+    <guid isPermaLink="true">https://verificer.com/blog/forest-carbon-credits-mrv-verra-vcs/</guid>
+    <pubDate>Wed, 09 Dec 2026 09:00:00 +0800</pubDate>
+    <category>Carbon reporting</category>
+    <description>How a forest conservation carbon project works under Verra&#x27;s Verified Carbon Standard, and how AI with satellite imagery and field data supports measurement, reporting and verification (MRV).</description>
+  </item>
+  <item>
+    <title>AI-assisted carbon reporting under ISO 14064: a guide for Malaysian companies</title>
+    <link>https://verificer.com/blog/ai-carbon-reporting-iso-14064/</link>
+    <guid isPermaLink="true">https://verificer.com/blog/ai-carbon-reporting-iso-14064/</guid>
+    <pubDate>Tue, 24 Nov 2026 09:00:00 +0800</pubDate>
+    <category>Carbon reporting</category>
+    <description>How AI speeds up greenhouse gas reporting under ISO 14064-1 for Malaysian manufacturers and listed companies: reading bills and fuel records, Scope 1, 2 and 3, and audit-ready evidence for verification.</description>
+  </item>
+  <item>
+    <title>How to size GPU hardware for an on-premise LLM</title>
+    <link>https://verificer.com/blog/gpu-sizing-on-premise-llm/</link>
+    <guid isPermaLink="true">https://verificer.com/blog/gpu-sizing-on-premise-llm/</guid>
+    <pubDate>Tue, 03 Nov 2026 09:00:00 +0800</pubDate>
+    <category>On-premise AI</category>
+    <description>A practical guide to sizing GPU servers for a private, on-premise large language model: model size, quantisation, memory, concurrent users and response time, with worked examples.</description>
+  </item>
+  <item>
+    <title>On-premise AI for Malaysian factories: 6 use cases that keep data inside the plant</title>
+    <link>https://verificer.com/blog/on-premise-ai-use-cases-manufacturing/</link>
+    <guid isPermaLink="true">https://verificer.com/blog/on-premise-ai-use-cases-manufacturing/</guid>
+    <pubDate>Tue, 06 Oct 2026 09:00:00 +0800</pubDate>
+    <category>Manufacturing</category>
+    <description>Six practical generative AI use cases for manufacturers in Malaysia, from SOP assistants to QC reports and maintenance planning, running on private LLMs so drawings and production data never leave the plant.</description>
+  </item>
+  <item>
+    <title>AI governance for Malaysian banks: a PDPA and RMiT checklist for generative AI</title>
+    <link>https://verificer.com/blog/pdpa-ai-governance-malaysian-banks/</link>
+    <guid isPermaLink="true">https://verificer.com/blog/pdpa-ai-governance-malaysian-banks/</guid>
+    <pubDate>Wed, 02 Sep 2026 09:00:00 +0800</pubDate>
+    <category>AI governance</category>
+    <description>A practical AI governance checklist for banks and financial institutions in Malaysia deploying generative AI, covering PDPA 2024 amendments, BNM RMiT, data residency, audit trails and human approval.</description>
+  </item>
+  <item>
+    <title>MCP servers explained: connecting AI to SAP, MES and core banking safely</title>
+    <link>https://verificer.com/blog/mcp-servers-explained/</link>
+    <guid isPermaLink="true">https://verificer.com/blog/mcp-servers-explained/</guid>
+    <pubDate>Wed, 12 Aug 2026 09:00:00 +0800</pubDate>
+    <category>MCP servers</category>
+    <description>What the Model Context Protocol (MCP) is, what an MCP server does, and how to build MCP servers that give AI agents controlled, audited access to enterprise systems.</description>
+  </item>
+  <item>
+    <title>Custom AI agent development in Malaysia: how we scope, build and govern agents</title>
+    <link>https://verificer.com/blog/custom-ai-agent-development-malaysia/</link>
+    <guid isPermaLink="true">https://verificer.com/blog/custom-ai-agent-development-malaysia/</guid>
+    <pubDate>Wed, 22 Jul 2026 09:00:00 +0800</pubDate>
+    <category>AI agents</category>
+    <description>A practical look at custom AI agent development for Malaysian enterprises: what an agent is, good first use cases, how agents connect to ERP and banking systems, and how to keep them safe.</description>
+  </item>
+  <item>
+    <title>Private AI hosting on premise in Malaysia: a practical guide</title>
+    <link>https://verificer.com/blog/private-ai-hosting-on-premise-malaysia/</link>
+    <guid isPermaLink="true">https://verificer.com/blog/private-ai-hosting-on-premise-malaysia/</guid>
+    <pubDate>Wed, 01 Jul 2026 09:00:00 +0800</pubDate>
+    <category>On-premise AI</category>
+    <description>How Malaysian enterprises run large language models on their own servers: why on-premise AI, which open-weight models, what hardware, how it meets PDPA, and what it costs to plan.</description>
+  </item>
+  <item>
+    <title>What is a forward deployed engineer, and why enterprise AI needs one</title>
+    <link>https://verificer.com/blog/what-is-a-forward-deployed-engineer/</link>
+    <guid isPermaLink="true">https://verificer.com/blog/what-is-a-forward-deployed-engineer/</guid>
+    <pubDate>Wed, 10 Jun 2026 09:00:00 +0800</pubDate>
+    <category>Forward deployed engineering</category>
+    <description>Forward deployed engineers embed with your team to turn AI pilots into production systems. Here is what the role is, how it differs from consulting, and why Malaysian enterprises use it.</description>
+  </item>
+</channel>
+</rss>
