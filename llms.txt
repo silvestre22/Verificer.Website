@@ -6,6 +6,7 @@ Key facts:
 - Services: forward deployed engineers; custom AI agent development; Model Context Protocol (MCP) server development; on-premise and private cloud LLM deployment (open-weight models such as Llama, Qwen, Mistral, DeepSeek; air-gap ready); AI governance and security (SSO, audit trail, human approval, evaluation; documentation mapped to Malaysia PDPA, BNM RMiT, Hong Kong PDPO, ISO/IEC 27001).
 - Carbon: ISO 14064-1 greenhouse gas inventories (Scope 1, 2, 3); nature-based carbon projects under Verra VCS with ISO 14064-2 quantification; audit-ready evidence for verification under ISO 14064-3; a forest reserve conservation carbon project in development; a patent application in China (No. 202411239529.9) for AI processing of carbon reduction data from electric transport.
 - Industries: manufacturing, banking and financial services, healthcare, government and GLCs, logistics, energy and utilities.
+- Verificer Tracker (https://tracker.verificer.com): GPS fleet and asset tracking platform in production. One live map refreshed every 2 seconds for vehicles, containers, generators, heavy equipment and vessels, with alerts, route history and monthly billing. Free company registration; the first admin account is free. GPS tracker providers and vendors are welcome to onboard their devices and customers.
 - EMAS (Enterprise Management Agent System): Verificer's library of agents and MCP connectors used as the starting point for client projects. Demo: https://demo-emas.verificer.com
 - Engagement model: discover (about 2 weeks), prototype (4 to 6 weeks), deploy (4 to 8 weeks), operate and extend.
 - Team: around 20 engineers. Cloud partners: Huawei Cloud, Alibaba Cloud.
@@ -13,6 +14,7 @@ Key facts:
 - Contact: sylvester@verificer.com, +60 12 2828 652 (WhatsApp). Hours: Monday to Friday, 9:00 to 18:00 GMT+8.
 
 ## Main pages
+- [Verificer Tracker customer portal](https://tracker.verificer.com)
 - [Home: services, on-premise AI, governance, industries, carbon, contact](https://verificer.com/)
 - [Blog](https://verificer.com/blog/)
 

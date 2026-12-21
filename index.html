@@ -136,7 +136,10 @@
     "Retrieval-augmented generation",
     "ISO 14064",
     "Verra Verified Carbon Standard",
-    "Carbon MRV"
+    "Carbon MRV",
+    "GPS tracking",
+    "Fleet management",
+    "Asset tracking"
    ],
    "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -231,6 +234,12 @@
         "Hong Kong"
        ]
       }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@id": "https://verificer.com/#tracker"
+      }
      }
     ]
    }
@@ -304,7 +313,45 @@
       "@type": "Answer",
       "text": "Yes. Verificer prepares ISO 14064-1 greenhouse gas inventories and develops nature-based carbon projects under Verra VCS, using AI to read source documents and satellite data so every figure is traceable for independent verification."
      }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Verificer have a GPS tracking platform?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Verificer Tracker (tracker.verificer.com) is a GPS fleet and asset tracking platform in production, with a live map refreshed every 2 seconds, alerts and route history. Company registration and the first admin account are free, and GPS tracker providers and vendors are welcome to onboard their devices and customers."
+     }
     }
+   ]
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://verificer.com/#tracker",
+   "name": "Verificer Tracker",
+   "url": "https://tracker.verificer.com",
+   "applicationCategory": "BusinessApplication",
+   "applicationSubCategory": "GPS fleet and asset tracking",
+   "operatingSystem": "Web browser",
+   "description": "GPS fleet and asset tracking platform in production: one live map refreshed every 2 seconds for vehicles, containers, generators, heavy equipment and vessels, with alerts, route history and monthly billing. Free company registration; first admin account free. GPS tracker providers and vendors are welcome to onboard.",
+   "featureList": [
+    "Live map with 2-second position updates",
+    "Alerts",
+    "Route history",
+    "Monthly billing",
+    "Multi-tenant company accounts with administrator-managed users"
+   ],
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "MYR",
+    "description": "Company registration and the first admin account are free."
+   },
+   "publisher": {
+    "@id": "https://verificer.com/#organization"
+   },
+   "areaServed": [
+    "Malaysia",
+    "Hong Kong"
    ]
   }
  ]
@@ -327,6 +374,7 @@
                 <li><a href="#on-premise">On-Premise AI</a></li>
                 <li><a href="#governance">Governance</a></li>
                 <li><a href="#industries">Industries</a></li>
+                <li><a href="#tracker">Tracker</a></li>
                 <li><a href="#carbon">Carbon</a></li>
                 <li><a href="blog/">Blog</a></li>
                 <li><a href="#about">About</a></li>
@@ -662,6 +710,57 @@
     </div>
 </section>
 
+<!-- TRACKER -->
+<section class="section tracker" id="tracker">
+    <div class="container tracker-inner">
+        <div class="tracker-copy reveal">
+            <p class="eyebrow eyebrow--light">Live in production · Verificer Tracker</p>
+            <h2>Every asset, verified in real time.</h2>
+            <p class="tracker-lead">Verificer Tracker is our GPS fleet and asset tracking platform, already running in production. Vehicles, containers, generators, heavy equipment and vessels appear on one live map, with positions refreshed every two seconds, alerts, route history and clear monthly billing.</p>
+            <ul class="tracker-points">
+                <li><strong>Live map.</strong> Every tracked asset on one screen, updated every 2 seconds.</li>
+                <li><strong>Alerts and route history.</strong> Know when something moves when it shouldn't, and replay where it went.</li>
+                <li><strong>Built for companies.</strong> Each customer gets its own tenant, and its administrator manages users and logins.</li>
+                <li><strong>Free to start.</strong> Registering your company is free, and the first admin account is free.</li>
+            </ul>
+            <div class="hero-actions">
+                <a class="btn btn-amber" href="https://tracker.verificer.com" target="_blank" rel="noopener">Register your company free</a>
+                <a class="btn btn-outline-light" href="mailto:sylvester@verificer.com?subject=Verificer%20Tracker%20partnership">GPS vendors: partner with us</a>
+            </div>
+        </div>
+
+        <div class="tracker-side reveal">
+            <figure class="manifest trackmap" aria-label="Illustration of the Verificer Tracker live map">
+                <figcaption class="manifest-bar">
+                    <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                    <span>tracker.verificer.com</span>
+                    <span class="manifest-status">live</span>
+                </figcaption>
+                <div class="trackmap-map" aria-hidden="true">
+                    <svg viewBox="0 0 400 220" preserveAspectRatio="none">
+                        <path class="route" d="M30 180 C 90 150, 110 90, 170 100 S 260 160, 300 110 S 360 50, 380 40" />
+                        <path class="road" d="M0 60 L400 140" /><path class="road" d="M120 0 L200 220" /><path class="road" d="M260 0 L330 220" />
+                    </svg>
+                    <span class="pin pin--a" style="left:42%;top:45%"></span>
+                    <span class="pin" style="left:74%;top:50%"></span>
+                    <span class="pin pin--b" style="left:18%;top:72%"></span>
+                    <span class="pin" style="left:60%;top:20%"></span>
+                    <span class="pin pin--a" style="left:88%;top:24%"></span>
+                </div>
+                <dl class="manifest-body">
+                    <div><dt>refresh</dt><dd class="ok">every 2 s</dd></div>
+                    <div><dt>assets</dt><dd>vehicles, containers, generators, heavy equipment, vessels</dd></div>
+                    <div><dt>features</dt><dd>live map · alerts · route history · monthly billing</dd></div>
+                </dl>
+            </figure>
+            <div class="tracker-vendors">
+                <h3>For GPS tracker providers and vendors</h3>
+                <p>Already selling GPS devices? Bring your devices and your customers onto Verificer Tracker instead of building and running your own portal. We welcome providers and vendors to onboard; email us and our engineers will help connect your devices.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
 <!-- CARBON -->
 <section class="section carbon" id="carbon">
     <div class="container">
@@ -866,6 +965,10 @@
                 <summary>Does Verificer provide carbon reporting services?</summary>
                 <p>Yes. Verificer prepares ISO 14064-1 greenhouse gas inventories and develops nature-based carbon projects under Verra VCS, using AI to read source documents and satellite data so every figure is traceable for independent verification.</p>
             </details>
+            <details class="faq-item reveal">
+                <summary>Does Verificer have a GPS tracking platform?</summary>
+                <p>Yes. Verificer Tracker (tracker.verificer.com) is a GPS fleet and asset tracking platform in production, with a live map refreshed every 2 seconds, alerts and route history. Company registration and the first admin account are free, and GPS tracker providers and vendors are welcome to onboard their devices and customers.</p>
+            </details>
         </div>
     </div>
 </section>
@@ -937,6 +1040,7 @@
                     <li><a href="#engagement">How we work</a></li>
                     <li><a href="blog/">Blog</a></li>
                     <li><a href="https://demo-emas.verificer.com" target="_blank" rel="noopener">EMAS demo</a></li>
+                    <li><a href="https://tracker.verificer.com" target="_blank" rel="noopener">Verificer Tracker</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
             </div>

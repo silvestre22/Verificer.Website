@@ -659,3 +659,35 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--amber); outline
   .post-cover { margin-top: 0; border-radius: 0; width: calc(100% + 32px); margin-left: -16px; box-shadow: none; }
   .prose { font-size: 1rem; }
 }
+
+/* ==========================================================
+   Verificer Tracker showcase
+   ========================================================== */
+.tracker { background: var(--ink); color: var(--on-ink); }
+.tracker-inner { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(40px, 6vw, 88px); align-items: center; }
+.tracker-copy { display: grid; gap: 1.1rem; }
+.tracker h2 { color: #fff; }
+.tracker-lead { color: var(--on-ink-muted); max-width: 58ch; font-size: 1.08rem; }
+.tracker-points { display: grid; gap: .9rem; margin-top: .6rem; }
+.tracker-points li { padding-left: 1.2rem; border-left: 2px solid var(--amber); color: var(--on-ink-muted); }
+.tracker-points strong { color: #fff; }
+.tracker-copy .hero-actions { margin-top: 1rem; }
+.tracker-side { display: grid; gap: 20px; }
+.trackmap-map {
+  position: relative; height: 220px; border-bottom: 1px solid var(--ink-line);
+  background-color: #151D26;
+  background-image: linear-gradient(rgba(255, 255, 255, .04) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, .04) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+.trackmap-map svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.trackmap-map .road { stroke: rgba(255, 255, 255, .08); stroke-width: 6; fill: none; }
+.trackmap-map .route { stroke: var(--amber); stroke-width: 2.5; fill: none; stroke-dasharray: 6 6; vector-effect: non-scaling-stroke; }
+.pin { position: absolute; width: 12px; height: 12px; margin: -6px 0 0 -6px; border-radius: 50%; background: var(--ok); box-shadow: 0 0 0 5px rgba(67, 196, 139, .2); }
+.pin--a { background: var(--amber); box-shadow: 0 0 0 5px rgba(246, 168, 28, .22); animation: pin-pulse 2s infinite; }
+.pin--b { background: #E5534B; box-shadow: 0 0 0 5px rgba(229, 83, 75, .22); }
+@keyframes pin-pulse { 50% { box-shadow: 0 0 0 10px rgba(246, 168, 28, 0); } }
+.tracker-vendors { border: 1px solid rgba(246, 168, 28, .45); border-radius: var(--radius-lg); padding: 22px 24px; background: var(--ink-2); display: grid; gap: .5rem; }
+.tracker-vendors h3 { color: #fff; }
+.tracker-vendors p { color: var(--on-ink-muted); font-size: .95rem; }
+@media (max-width: 960px) { .tracker-inner { grid-template-columns: 1fr; } }
+@media (max-width: 1080px) and (min-width: 961px) { .main-nav ul { gap: 14px; } .main-nav a:not(.btn) { font-size: .82rem; } }
