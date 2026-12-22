@@ -10,7 +10,7 @@ Key facts:
 - EMAS (Enterprise Management Agent System): Verificer's library of agents and MCP connectors used as the starting point for client projects. Try it as Verificer WAIA Agent: https://console-agent.verificer.com
 - Engagement model: discover (about 2 weeks), prototype (4 to 6 weeks), deploy (4 to 8 weeks), operate and extend.
 - Team: around 20 engineers. Cloud partners: Huawei Cloud, Alibaba Cloud.
-- Offices: No 9, Jalan Dafodil 5/3, 42500 Telok Panglima Garang, Selangor, Malaysia (HQ); San Po Kong, Kowloon, Hong Kong.
+- Offices: 127-1, Jalan PUJ 3/3, Taman Puncak Jalil, 43300 Seri Kembangan, Selangor, Malaysia (HQ); San Po Kong, Kowloon, Hong Kong.
 - Contact: sylvester@verificer.com, +60 12 2828 652 (WhatsApp). Hours: Monday to Friday, 9:00 to 18:00 GMT+8.
 
 ## Main pages
