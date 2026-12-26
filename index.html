@@ -139,7 +139,8 @@
     "Carbon MRV",
     "GPS tracking",
     "Fleet management",
-    "Asset tracking"
+    "Asset tracking",
+    "Forest carbon digital twins"
    ],
    "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -321,6 +322,14 @@
       "@type": "Answer",
       "text": "Yes. Verificer Tracker (tracker.verificer.com) is a GPS fleet and asset tracking platform in production, with a live map refreshed every 2 seconds, alerts and route history. Company registration and the first admin account are free, and GPS tracker providers and vendors are welcome to onboard their devices and customers."
      }
+    },
+    {
+     "@type": "Question",
+     "name": "What is Verificer Carbon Twin?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Verificer Carbon Twin is a 3D digital twin for forest carbon projects. It combines satellite imagery, terrain, canopy height and tree records on one map, from a whole forest reserve down to a single tree, and labels every layer as measured, estimated, simulated or waiting for data. It can also show boats, people, animals and birds detected by cameras around the forest."
+     }
     }
    ]
   },
@@ -353,6 +362,29 @@
     "Malaysia",
     "Hong Kong"
    ]
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://verificer.com/#carbon-twin",
+   "name": "Verificer Carbon Twin",
+   "url": "https://verificer.com/#carbon-twin",
+   "applicationCategory": "BusinessApplication",
+   "applicationSubCategory": "Forest carbon digital twin",
+   "operatingSystem": "Web browser",
+   "description": "Verificer Carbon Twin is a 3D digital twin for forest carbon projects. It combines satellite imagery, terrain, canopy height and tree records on one map, from a whole forest reserve down to a single tree, and labels every layer as measured, estimated, simulated or waiting for data. It can also show boats, people, animals and birds detected by cameras around the forest.",
+   "featureList": [
+    "3D map of forest reserves, compartments and trees",
+    "Satellite, terrain and canopy height layers with data status labels",
+    "Boat and person detection from long-range and thermal cameras",
+    "Animal and bird detection"
+   ],
+   "screenshot": [
+    "https://verificer.com/assets/images/verificer-carbon-twin.webp",
+    "https://verificer.com/assets/images/verificer-carbon-twin-detection.webp"
+   ],
+   "publisher": {
+    "@id": "https://verificer.com/#organization"
+   }
   }
  ]
 }
@@ -829,6 +861,67 @@
     </div>
 </section>
 
+<!-- CARBON TWIN -->
+<section class="section twin" id="carbon-twin">
+    <div class="container">
+        <div class="section-head section-head--split reveal">
+            <div>
+                <p class="eyebrow eyebrow--mint">Showcase: Verificer Carbon Twin</p>
+                <h2>A whole mangrove forest, down to a single tree.</h2>
+            </div>
+            <div class="twin-intro">
+                <p>Carbon Twin is our 3D digital twin for forest carbon projects. It brings satellite imagery, terrain, canopy height and tree records onto one map, so a project team can move from a whole reserve to one compartment to one tree.</p>
+                <div class="hero-actions">
+                    <a class="btn btn-amber" href="mailto:sylvester@verificer.com?subject=Verificer%20Carbon%20Twin">Contact us for details</a>
+                    <a class="btn btn-outline-light" href="blog/forest-carbon-credits-mrv-verra-vcs/#carbon-twin">How it supports MRV</a>
+                </div>
+            </div>
+        </div>
+
+        <figure class="twin-shot">
+            <a href="assets/images/verificer-carbon-twin.webp" target="_blank" rel="noopener" aria-label="Open the full-size Carbon Twin screenshot">
+                <picture>
+                    <source media="(max-width: 600px)" srcset="assets/images/verificer-carbon-twin-mobile.webp" width="580" height="290" />
+                    <img src="assets/images/verificer-carbon-twin.webp" alt="Verificer Carbon Twin showing a 3D view of a mangrove forest reserve in Kedah, with its compartments outlined, a list of map layers and a panel of tree and carbon figures" width="1600" height="794" loading="lazy" />
+                </picture>
+            </a>
+            <figcaption>Carbon Twin with the Kedah Mangrove Carbon Project open. The tree, species, health and carbon figures on screen are simulated sample data, not survey results, and the compartment boundaries are not official. Contains modified Copernicus Sentinel data 2026. Canopy height map: Meta and WRI, CC BY 4.0.</figcaption>
+        </figure>
+
+        <div class="twin-watch" id="carbon-twin-detection">
+            <div class="twin-watch-text">
+                <h3>It also watches who comes near the forest.</h3>
+                <p>Connect long-range and thermal cameras around a reserve. AI picks out what they see and places it on the 3D map, so your rangers know what was seen, where and when.</p>
+                <dl class="twin-seen">
+                    <div class="is-alert"><dt>Boats</dt><dd>Marked in red on the map, with the distance to the nearest forest compartment.</dd></div>
+                    <div class="is-alert"><dt>People and possible intruders</dt><dd>Counted and flagged in red, so the team can check whether they should be there.</dd></div>
+                    <div class="is-measured"><dt>Animals and birds</dt><dd>Shown in green, apart from the red markers, as a record of wildlife around the forest.</dd></div>
+                </dl>
+                <p>Open a detection to see its recording, live view or picture, along with the camera, the time and how certain the AI is.</p>
+            </div>
+            <figure class="twin-shot">
+                <a href="assets/images/verificer-carbon-twin-detection.webp" target="_blank" rel="noopener" aria-label="Open the full-size camera detection screenshot">
+                    <picture>
+                        <source media="(max-width: 600px)" srcset="assets/images/verificer-carbon-twin-detection-mobile.webp" width="520" height="520" />
+                        <img src="assets/images/verificer-carbon-twin-detection.webp" alt="Carbon Twin map with a boat marked beside a mangrove reserve, a card with the camera recording, time, certainty and position, and a list of boats, people, birds and animals seen by the cameras" width="1170" height="800" loading="lazy" />
+                    </picture>
+                </a>
+                <figcaption>The camera picture is a test feed: a computer drawing, not a real camera. The detections shown are test data, and each position is an estimate from the camera's direction and the height of its tower.</figcaption>
+            </figure>
+        </div>
+
+        <div class="twin-trust reveal">
+            <h3>Every layer says how far you can trust it.</h3>
+            <dl class="twin-labels">
+                <div class="is-measured"><dt>Measured</dt><dd>Satellite photos of the site from Copernicus Sentinel-2.</dd></div>
+                <div class="is-estimated"><dt>Estimated</dt><dd>Ground height, canopy height and traced compartment boundaries.</dd></div>
+                <div class="is-simulated"><dt>Simulated</dt><dd>Tree positions, species, health and carbon, until field plots replace them.</dd></div>
+                <div class="is-waiting"><dt>No data yet</dt><dd>Sample plots and change alerts stay switched off until surveys are in.</dd></div>
+            </dl>
+        </div>
+    </div>
+</section>
+
 <!-- CLIENTS & PARTNERS -->
 <section class="section clients" id="clients">
     <div class="container">
@@ -969,6 +1062,10 @@
                 <summary>Does Verificer have a GPS tracking platform?</summary>
                 <p>Yes. Verificer Tracker (tracker.verificer.com) is a GPS fleet and asset tracking platform in production, with a live map refreshed every 2 seconds, alerts and route history. Company registration and the first admin account are free, and GPS tracker providers and vendors are welcome to onboard their devices and customers.</p>
             </details>
+            <details class="faq-item reveal">
+                <summary>What is Verificer Carbon Twin?</summary>
+                <p>Verificer Carbon Twin is a 3D digital twin for forest carbon projects. It combines satellite imagery, terrain, canopy height and tree records on one map, from a whole forest reserve down to a single tree, and labels every layer as measured, estimated, simulated or waiting for data. It can also show boats, people, animals and birds detected by cameras around the forest.</p>
+            </details>
         </div>
     </div>
 </section>
@@ -1041,6 +1138,7 @@
                     <li><a href="blog/">Blog</a></li>
                     <li><a href="https://crew.verificer.com" target="_blank" rel="noopener">Verificer Crew</a></li>
                     <li><a href="https://tracker.verificer.com" target="_blank" rel="noopener">Verificer Tracker</a></li>
+                    <li><a href="#carbon-twin">Verificer Carbon Twin</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
             </div>

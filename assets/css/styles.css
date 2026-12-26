@@ -696,3 +696,43 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--amber); outline
 .product-figure { margin: 2rem 0; background: #fff; border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 16px; }
 .product-figure img { width: 100%; max-height: 460px; object-fit: contain; }
 .product-figure figcaption { font-size: .85rem; color: var(--muted); margin-top: .6rem; text-align: center; }
+
+/* ==========================================================
+   Verificer Carbon Twin showcase
+   ========================================================== */
+.twin { background: var(--forest); color: #D5E4DA; }
+.twin h2, .twin h3 { color: #fff; }
+.eyebrow--mint { color: #7FD1A0; }
+.eyebrow--mint::before { background: #7FD1A0; }
+.twin .section-head .eyebrow { margin-bottom: 1rem; }
+.twin-intro .hero-actions { margin-top: 1.4rem; }
+.twin-shot { margin: 0; }
+.twin-shot a { display: block; border: 1px solid rgba(255, 255, 255, .16); border-radius: var(--radius-lg); overflow: hidden; box-shadow: 0 30px 80px -30px rgba(0, 0, 0, .7); }
+.twin-shot img { width: 100%; }
+.twin-shot figcaption { font-size: .85rem; line-height: 1.55; color: #9DB8A6; margin-top: 14px; max-width: 95ch; }
+.prose .twin-shot { margin-block: 2rem; }
+.prose .twin-shot a { border-color: var(--line); box-shadow: none; }
+.prose .twin-shot figcaption { color: var(--muted); }
+.twin-trust { margin-top: 48px; }
+.twin-trust h3 { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.35rem, 2.4vw, 1.75rem); letter-spacing: -.02em; }
+.twin-labels { margin: 24px 0 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; }
+.twin-labels div { border-top: 2px solid var(--tone); padding-top: 14px; }
+.twin-labels dt { font-weight: 600; color: var(--tone); }
+.twin-labels dd { margin: .35rem 0 0; font-size: .95rem; }
+.is-measured { --tone: #7FD1A0; }
+.is-estimated { --tone: #9CC0FF; }
+.is-simulated { --tone: #F6C65B; }
+.is-waiting { --tone: #B9C6BE; }
+@media (max-width: 960px) { .twin-labels { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) { .twin-labels { grid-template-columns: 1fr; gap: 20px; } }
+
+/* Carbon Twin camera detection */
+.twin-watch { margin-top: 72px; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 48px; align-items: center; }
+.twin-watch h3 { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.35rem, 2.4vw, 1.75rem); letter-spacing: -.02em; }
+.twin-watch-text h3 { margin-bottom: 14px; }
+.twin-seen { margin: 22px 0; display: grid; gap: 16px; }
+.twin-seen div { border-top: 1px solid rgba(255, 255, 255, .16); padding-top: 14px; }
+.twin-seen dt { font-weight: 600; color: var(--tone); }
+.twin-seen dd { margin: .25rem 0 0; font-size: .95rem; }
+.is-alert { --tone: #FF9C8A; }
+@media (max-width: 960px) { .twin-watch { grid-template-columns: 1fr; gap: 32px; margin-top: 56px; } }
