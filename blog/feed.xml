@@ -7,6 +7,14 @@
   <description>Private AI, custom AI agents, MCP servers and AI-assisted carbon reporting in Malaysia.</description>
   <language>en-my</language>
   <item>
+    <title>Malware warning: a malicious Qwen4 model on Hugging Face targets AI coding agents</title>
+    <link>https://verificer.com/blog/qwen4-hugging-face-malware-warning/</link>
+    <guid isPermaLink="true">https://verificer.com/blog/qwen4-hugging-face-malware-warning/</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 +0800</pubDate>
+    <category>AI security</category>
+    <description>The Hugging Face upload AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF tricks AI coding agents into installing Windows malware. What happened, how to check your PC, and how to download AI models safely.</description>
+  </item>
+  <item>
     <title>10 business problems an office AI machine solves, and which model to use</title>
     <link>https://verificer.com/blog/llm-business-use-cases-office-ai-machine/</link>
     <guid isPermaLink="true">https://verificer.com/blog/llm-business-use-cases-office-ai-machine/</guid>
